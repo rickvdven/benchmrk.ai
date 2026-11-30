@@ -4,7 +4,8 @@ seoTitle: "Schneller beim Sled Push im HYROX: Kraft und Taktik"
 description: Schneller beim Sled Push wirst du mit schwerem Sled-Training, genug Beinkraft und wenig Stillstand. Mit Regeln, Gewichten und einem Beispieltraining.
 breadcrumb: Sled Push
 order: 8
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-11-30
 translationOf: gids/sled-push-sneller
 answer: >-
   Du wirst schneller beim Sled Push, wenn du schwerer trainierst als dein Rennengewicht, genug Beinkraft
@@ -20,7 +21,7 @@ summary:
 faq:
   - q: Wie schwer ist der Sled Push im HYROX?
     a: Laut Rulebook 102 kg bei Women Open, 152 kg bei Men Open und Women Pro und 202 kg bei Men Pro. Das ist inklusive Sled.
-  - q: Wie lange dauert der Sled Push im Schnitt?
+  - q: Wie lange dauert der Sled Push bei Freizeitathleten?
     a: In der Studie von Brandt und Kollegen mit 11 Freizeitathleten in Open dauerte er im Median 2,1 Minuten. Er war eine der schnellsten Stationen.
   - q: Warum ist Anhalten beim Sled Push so teuer?
     a: Einen stehenden Sled in Gang zu bringen braucht mehr Kraft, als ihn weiterrollen zu lassen. In einer Messstudie war die Haftreibung etwa 30 % höher als die Gleitreibung.
@@ -28,25 +29,31 @@ faq:
     a: Mit schweren Walking Lunges mit Kurzhanteln oder einer Langhantel, oder draußen mit Berg-Sprints von 20 Sekunden. Probiere aber vor deinem Rennen mindestens einmal einen echten Sled aus.
   - q: Welche Schuhe nimmst du für den Sled Push?
     a: Schuhe mit gutem Grip. HYROX selbst empfiehlt, darin zu investieren.
+  - q: Wie viel Zeit darf der Sled Push bei einer Zielzeit von 1:15 kosten?
+    a: In einem Rechenbeispiel aus dem Schnellcheck (Open Men, Schwellentempo 4:25/km, 16 Wochen, Stationen auf durchschnittlichem Niveau) sind es 2:49. Die Top 100 der PRO-Männer brauchten in der Saison 2024/25 2:26, mit 202 kg.
 sources:
   - title: HYROX Singles Rulebook, Saison 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: HYROX – The Fitness Race
     url: https://hyrox.com/the-fitness-race/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
+  - title: Benchmrk, Schnellcheck (Open Men, Schwellentempo 4:25/km, Ziel 1:15:00, 16 Wochen)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-11-30
+    note: Rechenbeispiel mit den Regeln der App (Stationen auf durchschnittlichem Niveau), keine Messung.
   - title: Andre et al. (2013), Determination of friction and pulling forces during a weighted sled pull, J Strength Cond Res
     url: https://pubmed.ncbi.nlm.nih.gov/22964856/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Cahill et al. (2020), Influence of resisted sled-push training on the sprint force-velocity profile, Scand J Med Sci Sports
     url: https://pubmed.ncbi.nlm.nih.gov/31742795/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
 ---
 ## Was sind die Regeln und Gewichte?
 
@@ -64,7 +71,16 @@ Wer die Lane verlässt oder eine andere Regel verletzt, bekommt zuerst eine Verw
 
 Für viele mehr als an anderen Stationen. Brandt und Kollegen (2025) fanden, dass der Sled Push bei Freizeitathleten in Open im Median 2,1 Minuten dauerte, eine der schnellsten Stationen. Aber Rappelt und Kollegen (2026), die sieben Saisons Pro-Ergebnisse analysierten, sahen, dass Kraftstationen wie die Sleds bei langsameren Athleten relativ viel zusätzliche Zeit kosten. Ihr Schluss: Du brauchst genug Kraft, um an diesen Stationen keine Zeit zu verlieren. Darüber bringt mehr Maximalkraft immer weniger.
 
-Zweifelst du, ob dein Sled Push eine Schwäche ist, sieh dir deine Prognose pro Station auf [HYROX-Endzeit vorhersagen](/de/hyrox-endzeit-vorhersagen) an.
+Auch an der PRO-Spitze ist der Sled Push eine Station für sich. In den Top 100 der PRO-Männer war er zwischen Saison 2018/19 und 2024/25 die einzige Station, die nicht schneller wurde. Und Athleten mit ähnlicher Endzeit lagen hier am weitesten auseinander: Die Rangverschiebung betrug 25,3 %, der höchste Wert aller Abschnitte.
+
+| Gruppe | Gewicht | Zeit Sled Push |
+|---|---|---|
+| Rechenbeispiel bei 1:15, Open Men | 152 kg | 2:49 |
+| 11 Freizeitathleten, simuliertes Rennen (Median) | 102 oder 152 kg | 2:08 |
+| Top 100 PRO-Männer, Saison 2018/19 | 202 kg | 2:20 |
+| Top 100 PRO-Männer, Saison 2024/25 | 202 kg | 2:26 |
+
+Das Rechenbeispiel stammt aus dem Modell hinter dem Schnellcheck (Open Men, Schwellentempo 4:25/km, Ziel 1:15:00, 16 Wochen, Stationen auf durchschnittlichem Niveau). Es ist ein Beispiel, kein echter Athlet. Zweifelst du, ob dein Sled Push eine Schwäche ist, sieh dir deine Prognose pro Station auf [HYROX-Endzeit vorhersagen](/de/hyrox-endzeit-vorhersagen) an.
 
 ## Warum muss der Sled weiterrollen?
 

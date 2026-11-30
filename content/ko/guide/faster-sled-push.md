@@ -5,7 +5,8 @@ description: sled push는 레이스 무게보다 무거운 sled 훈련, 충분�
 breadcrumb: Sled push
 order: 8
 translationOf: gids/sled-push-sneller
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-11-30
 answer: >-
   sled push는 레이스 무게보다 무겁게 훈련하고, 하체 근력을 충분히 쌓고, sled를 멈추지 않고 굴리면 빨라집니다.
   멈춘 sled를 움직이는 데는 굴러가는 sled를 계속 미는 것보다 힘이 더 듭니다. 한 측정 연구에서 정지 마찰은
@@ -19,7 +20,7 @@ summary:
 faq:
   - q: HYROX sled push는 얼마나 무겁나요?
     a: 룰북에 따르면 Women Open은 102 kg, Men Open과 Women Pro는 152 kg, Men Pro는 202 kg입니다. 모두 sled 무게를 포함합니다.
-  - q: sled push는 평균적으로 얼마나 걸리나요?
+  - q: 아마추어 선수의 sled push는 얼마나 걸리나요?
     a: Brandt 연구진의 연구에서 오픈 부문 아마추어 선수 11명은 중앙값 2.1분이 걸렸습니다. 가장 빠른 스테이션 중 하나였습니다.
   - q: sled push에서 멈추면 왜 손해가 큰가요?
     a: 멈춘 sled를 움직이려면 굴러가는 sled를 계속 미는 것보다 힘이 더 듭니다. 한 측정 연구에서 정지 마찰은 동적 마찰보다 약 30 % 높았습니다.
@@ -27,25 +28,31 @@ faq:
     a: 덤벨이나 바벨을 든 무거운 walking lunges, 또는 야외에서 20초 언덕 스프린트로 합니다. 그래도 레이스 전에 실제 sled를 최소 한 번은 밀어 보세요.
   - q: sled push에는 어떤 신발을 신나요?
     a: 접지력이 좋은 신발입니다. HYROX 자체도 여기에 투자하라고 권합니다.
+  - q: 목표 기록 1:15에서 sled push에 얼마나 써도 되나요?
+    a: 퀵 체크의 계산 예시(Open Men, 역치 페이스 4:25/km, 16주, 스테이션 평균 수준)에서는 2:49입니다. 프로 남자 상위 100명은 2024/25 시즌에 202 kg으로 2:26이 걸렸습니다.
 sources:
   - title: HYROX Singles Rulebook, 26/27 시즌
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: HYROX – The Fitness Race
     url: https://hyrox.com/the-fitness-race/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
+  - title: Benchmrk, 퀵 체크 (Open Men, 역치 페이스 4:25/km, 목표 1:15:00, 16주)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-11-30
+    note: 앱 규칙으로 계산한 예시(스테이션 평균 수준)이며 측정값이 아닙니다.
   - title: Andre et al. (2013), Determination of friction and pulling forces during a weighted sled pull, J Strength Cond Res
     url: https://pubmed.ncbi.nlm.nih.gov/22964856/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Cahill et al. (2020), Influence of resisted sled-push training on the sprint force-velocity profile, Scand J Med Sci Sports
     url: https://pubmed.ncbi.nlm.nih.gov/31742795/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
 ---
 ## 규칙과 무게는 어떻게 되나요?
 
@@ -63,7 +70,16 @@ sled를 50 m, 12.5 m씩 4번 밉니다. 26/27 시즌 룰북에 나와 있는 내
 
 많은 사람에게 다른 스테이션보다 더 많이 줄일 수 있습니다. Brandt 연구진(2025)에 따르면 오픈 부문 아마추어 선수의 sled push는 중앙값 2.1분으로 가장 빠른 스테이션 중 하나였습니다. 하지만 일곱 시즌의 프로 결과를 분석한 Rappelt 연구진(2026)은 sled 같은 근력 스테이션이 느린 선수에게 상대적으로 많은 추가 시간을 만든다고 보았습니다. 결론은 이 스테이션에서 시간을 잃지 않을 만큼의 근력이 필요하다는 것입니다. 그 이상은 최대 근력을 더 키워도 얻는 것이 점점 줄어듭니다.
 
-내 sled push가 약점인지 궁금하다면 [HYROX 기록 예측하기](/ko/predict-hyrox-finish-time)에서 스테이션별 예측을 확인하세요.
+프로 상위권에서도 sled push는 특별한 스테이션입니다. 프로 남자 상위 100명에서 2018/19 시즌부터 2024/25 시즌 사이에 빨라지지 않은 유일한 스테이션이었습니다. 그리고 최종 기록이 비슷한 선수들이 여기서 가장 크게 갈렸습니다. 순위 변동은 25.3 %로 모든 구간 중 가장 높았습니다.
+
+| 그룹 | 무게 | sled push 기록 |
+|---|---|---|
+| 1:15 계산 예시, Open Men | 152 kg | 2:49 |
+| 아마추어 선수 11명, 시뮬레이션 레이스(중앙값) | 102 또는 152 kg | 2:08 |
+| 프로 남자 상위 100명, 2018/19 시즌 | 202 kg | 2:20 |
+| 프로 남자 상위 100명, 2024/25 시즌 | 202 kg | 2:26 |
+
+계산 예시는 퀵 체크 뒤의 모델에서 나왔습니다(Open Men, 역치 페이스 4:25/km, 목표 1:15:00, 16주, 스테이션 평균 수준). 실제 선수가 아닌 예시입니다. 내 sled push가 약점인지 궁금하다면 [HYROX 기록 예측하기](/ko/predict-hyrox-finish-time)에서 스테이션별 예측을 확인하세요.
 
 ## sled는 왜 계속 굴러가야 하나요?
 
