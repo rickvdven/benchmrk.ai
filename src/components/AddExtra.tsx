@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import clsx from 'clsx';
 import { toast } from 'sonner';
-import { Activity, Dumbbell, StretchHorizontal, Plus, CheckCircle2, AlertTriangle, Moon, Sparkles, Waves } from 'lucide-react';
-import { placeFor, suggestExtra, weakestStations, type ExtraFocus, type Session } from '../engine';
+import { Activity, Bike, Dumbbell, Footprints, Home, StretchHorizontal, Plus, CheckCircle2, AlertTriangle, Moon, Sparkles, Sun, Waves } from 'lucide-react';
+import { placeFor, suggestExtra, weakestStations, type CardioMode, type ExtraFocus, type Session } from '../engine';
 import { useCoach, useMutations } from '../data/hooks';
 import { useI18n } from '../lib/i18n';
 
@@ -13,6 +13,11 @@ const FOCUS: { k: ExtraFocus; icon: typeof Activity; label: 'ex.coach' | 'ex.car
   { k: 'mobility', icon: StretchHorizontal, label: 'ex.mobility' },
   { k: 'recovery', icon: Waves, label: 'ex.recovery' },
 ];
+const SPORTS = [
+  { k: 'run', icon: Footprints, label: 'ex.sport.run' },
+  { k: 'bike', icon: Bike, label: 'ex.sport.bike' },
+  { k: 'other', icon: Activity, label: 'ex.sport.other' },
+] as const;
 const ADVICE = {
   go: { icon: CheckCircle2, cls: 'border-good/50 bg-good/10', tcls: 'text-good', key: 'ex.go' },
   caution: { icon: AlertTriangle, cls: 'border-warn/50 bg-warn/10', tcls: 'text-warn', key: 'ex.caution' },
@@ -26,6 +31,10 @@ export function AddExtra({ date, onAdded }: { date: string; onAdded: () => void 
   const { saveEntry } = useMutations();
   const [open, setOpen] = useState(false);
   const [focus, setFocus] = useState<ExtraFocus | null>(null);
+  // extra cardio: running, cycling (outside or indoor / Zwift) or something else; nothing picked = the coach decides
+  const [sport, setSport] = useState<'run' | 'bike' | 'other' | null>(null);
+  const [indoor, setIndoor] = useState(false);
+  const cardio: CardioMode | undefined = sport === 'bike' ? (indoor ? 'bike_indoor' : 'bike') : (sport ?? undefined);
   if (!c.profile) return null;
   const sug = focus
     ? suggestExtra(date, focus, {
@@ -37,6 +46,7 @@ export function AddExtra({ date, onAdded }: { date: string; onAdded: () => void 
         ceiling: c.rules?.achillesStiffnessCeiling ?? 4,
         weakest: weakestStations(c.profile.athlete, c.profile.category, c.baselines, 4),
         lang,
+        cardio,
         place: c.row ? placeFor(c.row.places, c.row.place_by_dow, c.byDate[date]?.place, (new Date(date + 'T00:00:00Z').getUTCDay() + 6) % 7) : null,
       })
     : null;
@@ -69,6 +79,44 @@ export function AddExtra({ date, onAdded }: { date: string; onAdded: () => void 
           </button>
         ))}
       </div>
+      {focus === 'cardio' && (
+        <div className="space-y-2">
+          <p className="text-xs font-semibold text-muted">{t('ex.sport')}</p>
+          <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label={t('ex.sport')}>
+            {SPORTS.map(({ k, icon: I, label }) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={sport === k}
+                onClick={() => setSport(k)}
+                className={clsx('flex items-center gap-2 rounded-lg border p-2.5 text-left text-xs', sport === k ? 'border-volt bg-volt/10' : 'border-line hover:border-muted')}
+              >
+                <I className="h-4 w-4 shrink-0 text-volt" aria-hidden /> {t(label)}
+              </button>
+            ))}
+          </div>
+          {sport === 'bike' && (
+            <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label={t('ex.sport.bike')}>
+              {([
+                [false, Sun, 'ex.bike.out'],
+                [true, Home, 'ex.bike.in'],
+              ] as const).map(([v, I, label]) => (
+                <button
+                  key={label}
+                  type="button"
+                  role="radio"
+                  aria-checked={indoor === v}
+                  onClick={() => setIndoor(v)}
+                  className={clsx('flex items-center gap-2 rounded-lg border p-2.5 text-left text-xs', indoor === v ? 'border-volt bg-volt/10' : 'border-line hover:border-muted')}
+                >
+                  <I className="h-4 w-4 shrink-0 text-volt" aria-hidden /> {t(label)}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
       {sug && A && (
         <>
           <div className={clsx('rounded-lg border p-3', A.cls)}>
