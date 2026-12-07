@@ -4,7 +4,7 @@ seoTitle: "Laufen nach einer Verletzung wieder aufbauen, HYROX"
 description: Halte deine Fitness mit Radfahren oder Aqua-Jogging, teste deine Wade und baue in 3 Wochen mit Gehen und Laufen auf. Immer mit deinem Physiotherapeuten.
 breadcrumb: Zurück nach Verletzung
 order: 14
-updated: 2026-10-22
+updated: 2026-12-07
 translationOf: gids/terug-naar-hardlopen-na-blessure
 answer: >-
   Lass deine Verletzung zuerst von einem Physiotherapeuten oder Arzt beurteilen. Halte in der Zwischenzeit
@@ -29,34 +29,40 @@ faq:
     a: Benchmrk nutzt als Rückkehrtest, dass Gehen, 20 bis 25 Wadenheben auf einem Bein und 10 Hops auf einem Bein schmerzfrei gehen. Besprich das immer mit deinem Physiotherapeuten.
   - q: Wie verhinderst du, dass die Verletzung zurückkommt?
     a: Trainiere weiter Kraft. In einer Metaanalyse halbierte Krafttraining fast die Zahl der Überlastungsverletzungen. Eine frühere Wadenverletzung erhöhte in einer anderen Studie das Risiko für eine neue deutlich.
+  - q: Bist du bereit für ein HYROX-Rennen, wenn du wieder 8 km laufen kannst?
+    a: Nicht unbedingt. Ein Übersichtsartikel von 2026 weist darauf hin, dass du auch die Stationen und das Laufen direkt nach einer Station wieder vertragen musst. Validierte Rückkehrkriterien speziell für HYROX gibt es noch nicht.
 sources:
   - title: Chittenden et al. (2026), Health problems in HYROX athletes – 12-week prospective cohort, Front Sports Act Living
     url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1937574/full
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Eyestone et al. (1993), Water running and cycling and 2-mile run performance, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/8427367/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Wilber et al. (1996), Water run training and maintenance of aerobic performance, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/8871917/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Tanaka (1994), Effects of cross-training, Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/7871294/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Silbernagel et al. (2007), Continued sports activity using a pain-monitoring model in Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/17307888/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Beyer et al. (2015), Heavy slow resistance versus eccentric training for Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/26018970/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Green et al. (2020), Return to play and recurrence after calf muscle strain injuries, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/33030961/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Hébert-Losier et al. (2017), Reliability and normative values for the standing heel-rise test, Physiotherapy
     url: https://pubmed.ncbi.nlm.nih.gov/28886865/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Lauersen et al. (2014), Exercise interventions to prevent sports injuries, Br J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/24100287/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
+  - title: El Kayali MKD, Neumann EM, Oehme S (2026). Musculoskeletal Demands, Injuries, Rehabilitation, and Return to Sport in HYROX Athletes. A Narrative Review. Sports (Basel) 14(11):528.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13808228/
+    accessed: 2026-12-07
+    note: Volltext gelesen, Abschnitt 6.2 und Abbildung 1.
 ---
 **Das ist keine medizinische Beratung.** Hast du Schmerzen, eine Verletzung oder Zweifel, lass es von einem Physiotherapeuten oder Arzt beurteilen. Hast du einen „Schuss" oder „Tritt" in der Wade gespürt, lass zuerst einen Achillessehnenriss ausschließen.
 
@@ -104,6 +110,25 @@ Schritt für Schritt, in etwa 3 Wochen. Das ist der Aufbau, den Benchmrk nach ei
 | 3 | 30 bis 40 Min locker + 4 entspannte Steigerungsläufe; Schwelle zurück mit der Hälfte der Wiederholungen |
 
 In Woche 3 läufst du die Läufe in deiner Sim noch im lockeren Tempo. Renntempo kommt erst danach. Bei einer Waden- oder Achillesverletzung lässt Benchmrk wadenlastige Stationen wie Sled Push, Lunges, Burpees und Wall Balls weg, solange die Verletzung aktiv ist. Lies dazu auch [Sled Push schneller](/de/ratgeber/sled-push-schneller) für die Ersatzübungen.
+
+## Wann bist du bereit für Stationen und eine Sim?
+
+Wenn du sie Schritt für Schritt wieder aufgebaut hast, nicht nur weil das Laufen wieder geht. Validierte Rückkehrkriterien speziell für HYROX gibt es noch nicht. Das schreiben El Kayali und Kollegen (2026) in einem Übersichtsartikel für Sportärzte. Sie schlagen eine Rückkehr in acht Schritten vor:
+
+| Schritt | Was du wieder machst |
+|---|---|
+| 1 | Grundfunktion und Reha für deine Verletzung |
+| 2 | Laufen und Krafttraining |
+| 3 | Einzelne HYROX-Stationen |
+| 4 | Stationen und Laufen kombiniert |
+| 5 | HYROX-Training unter Ermüdung |
+| 6 | Teilweise Rennsimulation |
+| 7 | Ein komplettes Rennen |
+| 8 | Zurück auf deinem alten Niveau oder bei deiner Zielzeit |
+
+Die Autoren nennen zwei Beispiele. Du kannst 8 km am Stück laufen, aber noch keine Lunges mit Gewicht machen. Oder du schneidest in einzelnen Krafttests gut ab, bekommst aber Beschwerden, wenn du direkt nach einer harten Station läufst. Laufen allein ist also kein Beweis, dass du bereit für ein Rennen bist. Die Reihenfolge ist auch nicht starr: Manche Stationen können je nach Verletzung früher zurückkommen.
+
+Es ist ein Vorschlag, noch nicht in Studien geprüft. Besprich die Schritte mit deinem Physiotherapeuten. Wie du eine Sim wieder aufbaust, steht in [Sim aufbauen](/de/ratgeber/hyrox-simulation-aufbauen).
 
 ## Was bedeutet eine Verletzung für dein Rennen?
 

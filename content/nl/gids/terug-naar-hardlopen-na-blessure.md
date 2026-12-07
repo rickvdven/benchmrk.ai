@@ -5,7 +5,7 @@ description: Houd je conditie vast met fietsen of aquajoggen, test of je kuit kl
 breadcrumb: Terug na blessure
 order: 14
 topic: opbouw
-updated: 2026-10-22
+updated: 2026-12-07
 answer: >-
   Laat je blessure eerst beoordelen door een fysiotherapeut of arts. Houd intussen je conditie vast met
   fietsen, roeien of aquajoggen op dezelfde hartslag; in studies bleef de looptijd op 3,2 km na 6 weken zo
@@ -28,34 +28,40 @@ faq:
     a: Benchmrk gebruikt als terugkeertest dat wandelen, 20 tot 25 keer kuitheffen op één been en 10 hops op één been pijnvrij gaan. Overleg dit altijd met je fysiotherapeut.
   - q: Hoe voorkom je dat de blessure terugkomt?
     a: Blijf kracht trainen. In een meta-analyse halveerde krachttraining bijna het aantal overbelastingsblessures. Een eerdere kuitblessure verhoogde in een andere studie het risico op een nieuwe flink.
+  - q: Ben je klaar voor een HYROX-race als je weer 8 km kunt lopen?
+    a: Niet per se. Een overzichtsartikel uit 2026 wijst erop dat je ook de stations en het lopen direct na een station weer moet verdragen. Gevalideerde terugkeercriteria specifiek voor HYROX bestaan nog niet.
 sources:
   - title: Chittenden et al. (2026), Health problems in HYROX athletes – 12-week prospective cohort, Front Sports Act Living
     url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1937574/full
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Eyestone et al. (1993), Water running and cycling and 2-mile run performance, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/8427367/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Wilber et al. (1996), Water run training and maintenance of aerobic performance, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/8871917/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Tanaka (1994), Effects of cross-training, Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/7871294/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Silbernagel et al. (2007), Continued sports activity using a pain-monitoring model in Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/17307888/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Beyer et al. (2015), Heavy slow resistance versus eccentric training for Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/26018970/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Green et al. (2020), Return to play and recurrence after calf muscle strain injuries, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/33030961/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Hébert-Losier et al. (2017), Reliability and normative values for the standing heel-rise test, Physiotherapy
     url: https://pubmed.ncbi.nlm.nih.gov/28886865/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Lauersen et al. (2014), Exercise interventions to prevent sports injuries, Br J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/24100287/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
+  - title: El Kayali MKD, Neumann EM, Oehme S (2026). Musculoskeletal Demands, Injuries, Rehabilitation, and Return to Sport in HYROX Athletes. A Narrative Review. Sports (Basel) 14(11):528.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13808228/
+    accessed: 2026-12-07
+    note: Volledige tekst gelezen, paragraaf 6.2 en figuur 1.
 ---
 **Dit is geen medisch advies.** Heb je pijn, een blessure of twijfel je, laat het dan beoordelen door een fysiotherapeut of arts. Voelde je een "schot" of "trap" in je kuit, laat dan eerst een scheur van de achillespees uitsluiten.
 
@@ -103,6 +109,25 @@ Stap voor stap, in ongeveer 3 weken. Dit is de opbouw die Benchmrk gebruikt na e
 | 3 | 30 tot 40 min rustig + 4 ontspannen versnellingen; drempel terug met de helft van de herhalingen |
 
 In week 3 loop je de runs in je sim nog op rustig tempo. Racetempo komt pas daarna. Bij een kuit- of achillesblessure laat Benchmrk kuitzware stations zoals de sled push, lunges, burpees en wall balls weg zolang de blessure actief is. Lees ook [sled push sneller](/nl/gids/sled-push-sneller) voor de vervangers.
+
+## Wanneer ben je klaar voor stations en een sim?
+
+Als je ze stap voor stap weer hebt opgebouwd, niet alleen omdat lopen weer gaat. Er bestaan nog geen gevalideerde terugkeercriteria specifiek voor HYROX. Dat schrijven El Kayali en collega's (2026) in een overzichtsartikel voor sportartsen. Zij stellen een terugkeer in acht stappen voor:
+
+| Stap | Wat je weer doet |
+|---|---|
+| 1 | Basisfunctie en revalidatie voor jouw blessure |
+| 2 | Hardlopen en krachttraining |
+| 3 | Losse HYROX-stations |
+| 4 | Stations en lopen gecombineerd |
+| 5 | HYROX-training onder vermoeidheid |
+| 6 | Gedeeltelijke racesimulatie |
+| 7 | Een volledige race |
+| 8 | Terug op je oude niveau of je doeltijd |
+
+De auteurs geven twee voorbeelden. Je kunt 8 km aan één stuk lopen, maar nog geen lunges met gewicht doen. Of je scoort goed in losse krachttests, maar krijgt klachten als je direct na een zwaar station loopt. Daarom is lopen alleen geen bewijs dat je klaar bent voor een race. De volgorde is ook niet strikt: sommige stations kunnen eerder terugkomen, afhankelijk van je blessure.
+
+Het is een voorstel, nog niet getoetst in onderzoek. Bespreek de stappen met je fysiotherapeut. Hoe je een sim weer opbouwt, staat in [HYROX-sim opbouwen](/nl/gids/hyrox-sim-opbouwen).
 
 ## Wat betekent een blessure voor je race?
 

@@ -4,7 +4,7 @@ seoTitle: "Return to running after injury, towards HYROX"
 description: Keep your fitness with cycling or aqua jogging, test whether your calf is ready and build up over 3 weeks of walking and running. Always with your physio.
 breadcrumb: Back after injury
 order: 14
-updated: 2026-10-22
+updated: 2026-12-07
 translationOf: gids/terug-naar-hardlopen-na-blessure
 answer: >-
   Have your injury assessed by a physiotherapist or doctor first. Meanwhile, keep your fitness with cycling,
@@ -28,34 +28,40 @@ faq:
     a: Benchmrk uses as a return test that walking, 20 to 25 single-leg calf raises and 10 single-leg hops are pain-free. Always discuss this with your physiotherapist.
   - q: How do you stop the injury coming back?
     a: Keep training strength. In a meta-analysis, strength training almost halved the number of overuse injuries. In another study, a previous calf injury raised the risk of a new one considerably.
+  - q: Are you ready for a HYROX race once you can run 8 km again?
+    a: Not necessarily. A 2026 review points out that you also need to tolerate the stations and running straight after a station again. Validated return criteria specific to HYROX do not exist yet.
 sources:
   - title: Chittenden et al. (2026), Health problems in HYROX athletes – 12-week prospective cohort, Front Sports Act Living
     url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1937574/full
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Eyestone et al. (1993), Water running and cycling and 2-mile run performance, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/8427367/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Wilber et al. (1996), Water run training and maintenance of aerobic performance, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/8871917/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Tanaka (1994), Effects of cross-training, Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/7871294/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Silbernagel et al. (2007), Continued sports activity using a pain-monitoring model in Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/17307888/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Beyer et al. (2015), Heavy slow resistance versus eccentric training for Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/26018970/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Green et al. (2020), Return to play and recurrence after calf muscle strain injuries, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/33030961/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Hébert-Losier et al. (2017), Reliability and normative values for the standing heel-rise test, Physiotherapy
     url: https://pubmed.ncbi.nlm.nih.gov/28886865/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Lauersen et al. (2014), Exercise interventions to prevent sports injuries, Br J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/24100287/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
+  - title: El Kayali MKD, Neumann EM, Oehme S (2026). Musculoskeletal Demands, Injuries, Rehabilitation, and Return to Sport in HYROX Athletes. A Narrative Review. Sports (Basel) 14(11):528.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13808228/
+    accessed: 2026-12-07
+    note: Full text read, section 6.2 and figure 1.
 ---
 **This is not medical advice.** If you have pain or an injury, or you are unsure, have it assessed by a physiotherapist or doctor. If you felt a "shot" or "kick" in your calf, have an Achilles tendon rupture ruled out first.
 
@@ -103,6 +109,25 @@ Step by step, over about 3 weeks. This is the build-up Benchmrk uses after a pas
 | 3 | 30 to 40 min easy + 4 relaxed strides; threshold back with half the reps |
 
 In week 3 you still run the runs in your sim at easy pace. Race pace comes only after that. With a calf or Achilles injury, Benchmrk leaves out calf-heavy stations such as the sled push, lunges, burpees and wall balls for as long as the injury is active. Also read [a faster sled push](/en/guide/faster-sled-push) for the substitutes.
+
+## When are you ready for stations and a sim?
+
+When you have built them back up step by step, not just because running works again. There are no validated return criteria specific to HYROX yet. That is what El Kayali and colleagues (2026) write in a review for sports physicians. They propose a return in eight steps:
+
+| Step | What you do again |
+|---|---|
+| 1 | Basic function and rehab for your injury |
+| 2 | Running and strength training |
+| 3 | Single HYROX stations |
+| 4 | Stations and running combined |
+| 5 | HYROX training under fatigue |
+| 6 | Partial race simulation |
+| 7 | A full race |
+| 8 | Back to your old level or your goal time |
+
+The authors give two examples. You can run 8 km in one go but cannot yet do loaded lunges. Or you score well in isolated strength tests but get symptoms when you run straight after a hard station. So running alone is no proof that you are ready for a race. The order is not strict either: some stations can come back earlier, depending on your injury.
+
+It is a proposal, not yet tested in research. Discuss the steps with your physiotherapist. How to build a sim back up is covered in [Build a sim](/en/guide/build-a-hyrox-simulation).
 
 ## What does an injury mean for your race?
 
