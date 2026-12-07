@@ -4,7 +4,7 @@ import { send } from '../_lib/mail';
 import { benchmarkMail, simpleMail, weeklyMail } from '../_lib/templates';
 import { checkSocialToken } from '../_lib/socialToken';
 import { isComplete, type ProfileRow } from '../../src/data/mapping';
-import { todayISO, dowOf, addDays } from '../../src/engine/index';
+import { todayISO, dowOf, addDays, restWeeksOf } from '../../src/engine/index';
 
 /** Daily job (Vercel Cron, 05:00 UTC): Monday weekly digest, benchmark reminder for tomorrow, trial ending. */
 export default async function handler(req: VercelRequest, res: VercelResponse) {
@@ -28,14 +28,16 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (!isComplete(row) || !row.email || row.race_date! < today) continue;
     const gid = (row as { gym_id?: string | null }).gym_id;
     if (!row.sim_protocol && gid && gymProto.get(gid)) row.sim_protocol = gymProto.get(gid) as ProfileRow['sim_protocol'];
-    const [{ data: entries }, { data: morning }] = await Promise.all([
+    const [{ data: entries }, { data: morning }, { data: rest }] = await Promise.all([
       s.from('session_entries').select('date,completed').eq('user_id', row.id),
       s.from('morning_checks').select('date,score').eq('user_id', row.id),
+      s.from('plan_changes').select('kind,created_at,payload').eq('user_id', row.id).eq('kind', 'deload'),
     ]);
     const ctx = {
       row,
       completed: Object.fromEntries((entries ?? []).filter((e) => e.completed).map((e) => [e.date, true])),
       morning: Object.fromEntries((morning ?? []).map((m) => [m.date, m.score])),
+      restWeeks: restWeeksOf(rest),
       today,
     };
     try {

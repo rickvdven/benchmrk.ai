@@ -370,6 +370,12 @@ export interface PlanOptions {
   today?: string;
   /** place chosen for a single session (date → place id) */
   placeByDate?: Record<string, string>;
+  /**
+   * Start dates of rest weeks the member accepted (Cockpit → "Take an easier week?" → Apply). Every date from the
+   * start up to 6 days later gets the same lighter load as a planned deload week. Weeks that are already a deload,
+   * taper or race week stay as they are; dates before the start are never touched.
+   */
+  restWeeks?: string[];
 }
 
 const IMPACT: Session['type'][] = ['threshold', 'intervals', 'easy', 'long', 'sim', 'wod'];
@@ -455,6 +461,7 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
 
     const weekStart = addDays(start, wi * 7);
     const sessions: Session[] = [];
+    let chosenRest = false;
     let thresholdUsed = false;
     let simUsed = false;
     for (let d = 0; d < 7; d++) {
@@ -487,11 +494,16 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
       // race week: no big sim, long run or heavy lifting, but keep the number of sessions (frequency cut ≤ 20 %)
       const raceWeekEasy = toRace <= rs.taper.raceWeekEasyDays && (type === 'sim' || type === 'long' || type === 'intervals');
       if (raceWeekEasy) type = 'easy';
+      // a rest week the member accepted: same lighter load as a planned deload week, from the day it was accepted
+      const restDay = !deload && phase !== 'taper' && !raceWeek && !!opts.restWeeks?.some((f) => date >= f && date < addDays(f, 7));
+      if (restDay) chosenRest = true;
+      const dayDeload = deload || restDay;
+      const dayKm = restDay ? weekKm * rs.volume.deloadFactor : weekKm;
 
       let s: Partial<Session>;
       switch (type) {
         case 'threshold':
-          s = thresholdSession(c, phase, st, deload, raceWeek);
+          s = thresholdSession(c, phase, st, dayDeload, raceWeek);
           if (!thresholdUsed) {
             if (bWeek[1] === wi && !raceWeek) {
               s.benchmark = 1;
@@ -515,12 +527,12 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
           break;
         case 'intervals':
           if (c.inj.noSpeed) {
-            s = thresholdSession(c, phase === 'taper' ? 'taper' : 'base', st, deload, raceWeek);
+            s = thresholdSession(c, phase === 'taper' ? 'taper' : 'base', st, dayDeload, raceWeek);
             s.description = injuryNote(lang, 'intSwap') + '\n' + s.description;
           } else s = intervalSession(c, phase, raceWeek);
           break;
         case 'easy':
-          s = easySession(c, Math.max(4, Math.round(weekKm * (raceWeekEasy ? rs.taper.raceWeekEasyShare : rs.volume.easyShare))));
+          s = easySession(c, Math.max(4, Math.round(dayKm * (raceWeekEasy ? rs.taper.raceWeekEasyShare : rs.volume.easyShare))));
           if (raceWeekEasy) {
             s.description = tx(lang, 'taper.easy', { pace: fmtMmss(c.racePace) }) + '\n' + s.description;
             s.sourceKey = 'Mujika';
@@ -530,7 +542,7 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
           // a race-size sim this week already carries a lot of running → shorter long run
           s = longSession(
             c,
-            Math.max(rs.volume.longMinKm, Math.min(a.sex === 'woman' ? rs.volume.longMaxKmWoman : rs.volume.longMaxKmMan, Math.round(weekKm * rs.volume.longShare * (heavySim ? rs.volume.longHeavySimFactor : 1)))),
+            Math.max(rs.volume.longMinKm, Math.min(a.sex === 'woman' ? rs.volume.longMaxKmWoman : rs.volume.longMaxKmMan, Math.round(dayKm * rs.volume.longShare * (heavySim ? rs.volume.longHeavySimFactor : 1)))),
             phase,
           );
           break;
@@ -601,7 +613,8 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
         s.placeChosen = !!opts.placeByDate?.[date];
       }
       if (s.cross) s.warmup = undefined;
-      let session: Session = { ...base, ...s, deload } as Session;
+      if (restDay && s.type !== 'rest') s.description = tx(lang, 'restwk.note', { pct: Math.round((1 - rs.volume.deloadFactor) * 100) }) + '\n' + (s.description ?? '');
+      let session: Session = { ...base, ...s, deload: dayDeload } as Session;
       if (phase === 'taper' && !session.sourceKey && session.type !== 'rest') session.sourceKey = 'Bosquet';
       if (s.type !== 'rest' && s.type !== 'recovery' && s.type !== 'strength') session.tip = tx(lang, `tip.${a.archetype}`);
       const score = opts.flare?.[date];
@@ -617,7 +630,7 @@ export function generatePlan(p: Profile, opts: PlanOptions = {}): Week[] {
       }
       sessions.push(session);
     }
-    weeks.push({ index: wi + 1, start: weekStart, phase, phaseWeek, phaseLen, deload, sessions });
+    weeks.push({ index: wi + 1, start: weekStart, phase, phaseWeek, phaseLen, deload: deload || chosenRest, sessions });
   }
   return weeks;
 }

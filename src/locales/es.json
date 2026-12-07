@@ -429,6 +429,7 @@
     "rec.achilles": " Descensos excéntricos de gemelo 3×15 por lado.",
     "rest.title": "Día de descanso",
     "rest.desc": "Sin entrenamiento. Duerme, come bien y da un paseo si te apetece.",
+    "restwk.note": "Semana de descanso a petición tuya: unos {pct} % menos de volumen de carrera, calidad corta.",
     "wod.title": "WOD de gym / entrenador",
     "wod.desc": "Tu clase de gym o WOD del entrenador. Registra lo que había en la pizarra y tu esfuerzo.",
     "wod.raceweek": "Semana de carrera: solo técnica, nada al fallo.",

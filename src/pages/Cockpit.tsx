@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 import clsx from 'clsx';
 import { toast } from 'sonner';
 import { Award, ShieldAlert } from 'lucide-react';
-import { STATIONS, stationLabel, goalStationTargets, radarScores, weekMilestone, daysBetween, fmtHms, fmtMmss, mondayOf, phaseLabel, weekOf, zones, type Session } from '../engine';
+import { STATIONS, stationLabel, goalStationTargets, radarScores, weekMilestone, addDays, daysBetween, fmtHms, fmtMmss, mondayOf, phaseLabel, weekOf, zones, type Session } from '../engine';
 import { useAuth, useBenchmarks, useCoach, useMutations, usePlanChanges, useTeam } from '../data/hooks';
 import { toBenchmark } from '../data/mapping';
 import { useCardOffer } from '../components/CardOffer';
@@ -90,7 +90,11 @@ export default function Cockpit() {
   // answer it once per calendar week instead of once per set of evidence
   const weekStart = mondayOf(today);
   const adjustKey = adjust ? (adjust.kind === 'deload' ? `deload:${weekStart}` : `${adjust.kind}:${adjust.evidence.join(',')}`) : null;
-  const deloadApplied = adjust?.kind === 'deload' && (changes.data ?? []).some((ch) => ch.kind === 'deload' && String(ch.created_at).slice(0, 10) >= weekStart);
+  // already answered this week, or a rest week the member accepted is still running
+  const deloadApplied =
+    adjust?.kind === 'deload' &&
+    ((changes.data ?? []).some((ch) => ch.kind === 'deload' && String(ch.created_at).slice(0, 10) >= weekStart) ||
+      (c.planOpts.restWeeks ?? []).some((f) => f <= today && today < addDays(f, 7)));
   const stiffCeiling = c.rules?.achillesStiffnessCeiling ?? 4;
   const hasScore = typeof todayScore === 'number';
   const z = zones(profile.athlete.lthr, profile.athlete.maxHr);
@@ -127,7 +131,8 @@ export default function Cockpit() {
                     await updateProfile({ pace_adjust_sec: (row.pace_adjust_sec ?? 0) + delta });
                     await addChange(adjust.kind, t(`ck.adjust.${adjust.kind}` as I18nKey, { n: adjust.sec }), { delta, evidence: adjust.evidence });
                   } else {
-                    await addChange('deload', t('ck.adjust.deload'), { evidence: adjust.evidence });
+                    // `from` starts the lighter week in the plan (generatePlan restWeeks): today and the 6 days after it
+                    await addChange('deload', t('ck.adjust.deload'), { evidence: adjust.evidence, from: today });
                   }
                   localStorage.setItem('rox:dismiss-adjust', adjustKey!);
                   setDismissed(adjustKey);

@@ -15312,6 +15312,7 @@ var de_default = {
     "rec.achilles": " Exzentrische Wadendrops 3\xD715 pro Seite.",
     "rest.title": "Ruhetag",
     "rest.desc": "Kein Training. Schlaf, Essen, gern ein Spaziergang.",
+    "restwk.note": "Ruhewoche auf deinen Wunsch: etwa {pct} % weniger Laufumfang, Qualit\xE4t kurz gehalten.",
     "wod.title": "Gym- / Trainer-WOD",
     "wod.desc": "Dein Gym-Kurs oder Trainer-WOD. Logge, was an der Tafel stand, und deine Belastung.",
     "wod.raceweek": "Rennwoche: nur Technik, nichts bis zum Muskelversagen.",
@@ -15932,6 +15933,7 @@ var es_default = {
     "rec.achilles": " Descensos exc\xE9ntricos de gemelo 3\xD715 por lado.",
     "rest.title": "D\xEDa de descanso",
     "rest.desc": "Sin entrenamiento. Duerme, come bien y da un paseo si te apetece.",
+    "restwk.note": "Semana de descanso a petici\xF3n tuya: unos {pct} % menos de volumen de carrera, calidad corta.",
     "wod.title": "WOD de gym / entrenador",
     "wod.desc": "Tu clase de gym o WOD del entrenador. Registra lo que hab\xEDa en la pizarra y tu esfuerzo.",
     "wod.raceweek": "Semana de carrera: solo t\xE9cnica, nada al fallo.",
@@ -16552,6 +16554,7 @@ var ko_default = {
     "rec.achilles": " \uD3B8\uC2EC\uC131 \uCE74\uD504 \uB4DC\uB86D \uC591\uCABD 3\xD715.",
     "rest.title": "\uD734\uC2DD\uC77C",
     "rest.desc": "\uD6C8\uB828 \uC5C6\uC74C. \uC7A0, \uC2DD\uC0AC, \uC6D0\uD55C\uB2E4\uBA74 \uC0B0\uCC45.",
+    "restwk.note": "\uC694\uCCAD\uD55C \uD68C\uBCF5 \uC8FC\uAC04: \uB7EC\uB2DD \uBCFC\uB968 \uC57D {pct}% \uAC10\uC18C, \uAC15\uB3C4 \uD6C8\uB828\uC740 \uC9E7\uAC8C.",
     "wod.title": "\uCCB4\uC721\uAD00 / \uD2B8\uB808\uC774\uB108 WOD",
     "wod.desc": "\uCCB4\uC721\uAD00 \uC218\uC5C5\uC774\uB098 \uD2B8\uB808\uC774\uB108 WOD. \uBCF4\uB4DC\uC5D0 \uC788\uB358 \uB0B4\uC6A9\uACFC \uAC15\uB3C4\uB97C \uAE30\uB85D\uD558\uC138\uC694.",
     "wod.raceweek": "\uB808\uC774\uC2A4 \uC8FC\uAC04: \uAE30\uC220 \uC704\uC8FC\uB85C, \uD55C\uACC4\uAE4C\uC9C0 \uD558\uC9C0 \uB9C8\uC138\uC694.",
@@ -16772,6 +16775,7 @@ var en = {
   "rec.achilles": " Eccentric calf drops 3\xD715 each side.",
   "rest.title": "Rest day",
   "rest.desc": "No training. Sleep, food, a walk if you like.",
+  "restwk.note": "Rest week you chose: about {pct} % less running volume, quality kept short.",
   "wod.title": "Gym / trainer WOD",
   "wod.desc": "Your gym class or trainer WOD. Log what was on the board and your effort.",
   "wod.raceweek": "Race week: technique only, nothing to failure.",
@@ -16869,6 +16873,7 @@ var nl = {
   "rec.achilles": " Excentrische kuitdrops 3\xD715 per kant.",
   "rest.title": "Rustdag",
   "rest.desc": "Geen training. Slapen, eten, eventueel wandelen.",
+  "restwk.note": "Rustweek op jouw verzoek: ongeveer {pct} % minder loopvolume, kwaliteit kort gehouden.",
   "wod.title": "Gym / trainer-WOD",
   "wod.desc": "Je groepsles of trainer-WOD. Log wat er op het bord stond en hoe zwaar het was.",
   "wod.raceweek": "Raceweek: alleen techniek, niets tot falen.",
@@ -17900,6 +17905,7 @@ function generatePlan(p, opts = {}) {
     c.weekKm = weekKm;
     const weekStart = addDays(start, wi * 7);
     const sessions = [];
+    let chosenRest = false;
     let thresholdUsed = false;
     let simUsed = false;
     for (let d = 0; d < 7; d++) {
@@ -17929,10 +17935,14 @@ function generatePlan(p, opts = {}) {
       if (toRace === 2) type = "rest";
       const raceWeekEasy = toRace <= rs.taper.raceWeekEasyDays && (type === "sim" || type === "long" || type === "intervals");
       if (raceWeekEasy) type = "easy";
+      const restDay = !deload && phase !== "taper" && !raceWeek && !!opts.restWeeks?.some((f) => date >= f && date < addDays(f, 7));
+      if (restDay) chosenRest = true;
+      const dayDeload = deload || restDay;
+      const dayKm = restDay ? weekKm * rs.volume.deloadFactor : weekKm;
       let s;
       switch (type) {
         case "threshold":
-          s = thresholdSession(c, phase, st, deload, raceWeek);
+          s = thresholdSession(c, phase, st, dayDeload, raceWeek);
           if (!thresholdUsed) {
             if (bWeek[1] === wi && !raceWeek) {
               s.benchmark = 1;
@@ -17956,12 +17966,12 @@ function generatePlan(p, opts = {}) {
           break;
         case "intervals":
           if (c.inj.noSpeed) {
-            s = thresholdSession(c, phase === "taper" ? "taper" : "base", st, deload, raceWeek);
+            s = thresholdSession(c, phase === "taper" ? "taper" : "base", st, dayDeload, raceWeek);
             s.description = injuryNote(lang, "intSwap") + "\n" + s.description;
           } else s = intervalSession(c, phase, raceWeek);
           break;
         case "easy":
-          s = easySession(c, Math.max(4, Math.round(weekKm * (raceWeekEasy ? rs.taper.raceWeekEasyShare : rs.volume.easyShare))));
+          s = easySession(c, Math.max(4, Math.round(dayKm * (raceWeekEasy ? rs.taper.raceWeekEasyShare : rs.volume.easyShare))));
           if (raceWeekEasy) {
             s.description = tx(lang, "taper.easy", { pace: fmtMmss(c.racePace) }) + "\n" + s.description;
             s.sourceKey = "Mujika";
@@ -17970,7 +17980,7 @@ function generatePlan(p, opts = {}) {
         case "long":
           s = longSession(
             c,
-            Math.max(rs.volume.longMinKm, Math.min(a.sex === "woman" ? rs.volume.longMaxKmWoman : rs.volume.longMaxKmMan, Math.round(weekKm * rs.volume.longShare * (heavySim ? rs.volume.longHeavySimFactor : 1)))),
+            Math.max(rs.volume.longMinKm, Math.min(a.sex === "woman" ? rs.volume.longMaxKmWoman : rs.volume.longMaxKmMan, Math.round(dayKm * rs.volume.longShare * (heavySim ? rs.volume.longHeavySimFactor : 1)))),
             phase
           );
           break;
@@ -18037,7 +18047,8 @@ function generatePlan(p, opts = {}) {
         s.placeChosen = !!opts.placeByDate?.[date];
       }
       if (s.cross) s.warmup = void 0;
-      let session = { ...base, ...s, deload };
+      if (restDay && s.type !== "rest") s.description = tx(lang, "restwk.note", { pct: Math.round((1 - rs.volume.deloadFactor) * 100) }) + "\n" + (s.description ?? "");
+      let session = { ...base, ...s, deload: dayDeload };
       if (phase === "taper" && !session.sourceKey && session.type !== "rest") session.sourceKey = "Bosquet";
       if (s.type !== "rest" && s.type !== "recovery" && s.type !== "strength") session.tip = tx(lang, `tip.${a.archetype}`);
       const score = opts.flare?.[date];
@@ -18053,7 +18064,7 @@ function generatePlan(p, opts = {}) {
       }
       sessions.push(session);
     }
-    weeks.push({ index: wi + 1, start: weekStart, phase, phaseWeek, phaseLen, deload, sessions });
+    weeks.push({ index: wi + 1, start: weekStart, phase, phaseWeek, phaseLen, deload: deload || chosenRest, sessions });
   }
   return weeks;
 }
@@ -18061,6 +18072,18 @@ function compliance(weeks, completed, today, from = "0000-00-00") {
   const due = weeks.flatMap((w) => w.sessions).filter((s) => s.date >= from && (s.date < today || s.date === today && completed[s.date]) && s.type !== "rest" && s.type !== "race").filter((s) => !s.extra || completed[s.date]);
   if (!due.length) return null;
   return Math.round(due.filter((s) => completed[s.date]).length / due.length * 100);
+}
+
+// src/engine/adaptive.ts
+function restWeeksOf(changes) {
+  const out = /* @__PURE__ */ new Set();
+  for (const ch of changes ?? []) {
+    if (ch.kind !== "deload") continue;
+    const from = ch.payload?.from;
+    const d = typeof from === "string" && /^\d{4}-\d{2}-\d{2}$/.test(from) ? from : String(ch.created_at).slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) out.add(d);
+  }
+  return [...out].sort();
 }
 
 // src/engine/extras.ts
@@ -18351,7 +18374,7 @@ function planFor(c) {
   const lang = langOf(c.row);
   const p = toProfile(c.row);
   const today = c.today ?? todayISO();
-  const weeks = generateSeason(p, { lang, flare: c.morning, today });
+  const weeks = generateSeason(p, { lang, flare: c.morning, today, restWeeks: c.restWeeks });
   return { lang, p: currentProfile(p, today), today, weeks };
 }
 function weeklyMail(c) {
@@ -18546,14 +18569,16 @@ async function handler(req, res) {
     if (!isComplete(row) || !row.email || row.race_date < today) continue;
     const gid = row.gym_id;
     if (!row.sim_protocol && gid && gymProto.get(gid)) row.sim_protocol = gymProto.get(gid);
-    const [{ data: entries }, { data: morning }] = await Promise.all([
+    const [{ data: entries }, { data: morning }, { data: rest }] = await Promise.all([
       s.from("session_entries").select("date,completed").eq("user_id", row.id),
-      s.from("morning_checks").select("date,score").eq("user_id", row.id)
+      s.from("morning_checks").select("date,score").eq("user_id", row.id),
+      s.from("plan_changes").select("kind,created_at,payload").eq("user_id", row.id).eq("kind", "deload")
     ]);
     const ctx = {
       row,
       completed: Object.fromEntries((entries ?? []).filter((e) => e.completed).map((e) => [e.date, true])),
       morning: Object.fromEntries((morning ?? []).map((m) => [m.date, m.score])),
+      restWeeks: restWeeksOf(rest),
       today
     };
     try {
