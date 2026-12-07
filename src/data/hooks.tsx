@@ -4,6 +4,7 @@ import type { Session as AuthSession, User } from '@supabase/supabase-js';
 import { supabase } from '../lib/supabase';
 import { write } from '../lib/queue';
 import {
+  restWeeksOf,
   applyBenchmark,
   calibrationOf,
   compliance,
@@ -135,6 +136,20 @@ export function usePlanChanges() {
       const { data, error } = await supabase.from('plan_changes').select('*').eq('user_id', user!.id).order('created_at', { ascending: false }).limit(50);
       if (error) throw error;
       return data ?? [];
+    },
+  });
+}
+
+/** Rest weeks the member accepted in the Cockpit (plan_changes kind 'deload'); generatePlan makes those days lighter. */
+export function useRestWeeks() {
+  const { user } = useAuth();
+  return useQuery({
+    queryKey: ['changes', user?.id, 'deload'],
+    enabled: !!user,
+    queryFn: async () => {
+      const { data, error } = await supabase.from('plan_changes').select('kind,created_at,payload').eq('user_id', user!.id).eq('kind', 'deload');
+      if (error) throw error;
+      return restWeeksOf(data);
     },
   });
 }
@@ -438,6 +453,7 @@ export function useCoach(lang: import('../engine').Lang) {
   const entries = useEntries();
   const morning = useMorning();
   const rb = useRulesAndBaselines();
+  const restWeeks = useRestWeeks();
   const today = todayISO();
   // the doubles team that belongs to the race the forecast is about (main race or a season race)
   const targetTeamId = useMemo(() => {
@@ -471,6 +487,7 @@ export function useCoach(lang: import('../engine').Lang) {
       today,
       sharedSimDow: team.team?.shared_sim_dow ?? null,
       placeByDate: Object.fromEntries((entries.data ?? []).filter((e) => e.place).map((e) => [e.date, e.place!])),
+      restWeeks: restWeeks.data ?? [],
     };
     // every day follows the rule set that was pinned on that date: an applied update never rewrites the past
     const pins: RulePin[] = pinsOf(versions.data, row.rule_set_version ?? 1);
@@ -512,7 +529,7 @@ export function useCoach(lang: import('../engine').Lang) {
       pins,
       versions: versions.data ?? null,
     } as const;
-  }, [prof.data, prof.isLoading, entries.data, morning.data, rb.data, team, gym.data, versions.data, lang, today]);
+  }, [prof.data, prof.isLoading, entries.data, morning.data, rb.data, restWeeks.data, team, gym.data, versions.data, lang, today]);
 }
 
 // ---------------- mutations ----------------

@@ -429,6 +429,7 @@
     "rec.achilles": " Exzentrische Wadendrops 3×15 pro Seite.",
     "rest.title": "Ruhetag",
     "rest.desc": "Kein Training. Schlaf, Essen, gern ein Spaziergang.",
+    "restwk.note": "Ruhewoche auf deinen Wunsch: etwa {pct} % weniger Laufumfang, Qualität kurz gehalten.",
     "wod.title": "Gym- / Trainer-WOD",
     "wod.desc": "Dein Gym-Kurs oder Trainer-WOD. Logge, was an der Tafel stand, und deine Belastung.",
     "wod.raceweek": "Rennwoche: nur Technik, nichts bis zum Muskelversagen.",

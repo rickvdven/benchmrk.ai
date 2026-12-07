@@ -40,6 +40,21 @@ export function evaluate(logs: LoggedSession[], morning: Record<string, number>,
   return null;
 }
 
+/**
+ * Start dates of the rest weeks a member accepted, from their plan_changes rows (kind 'deload'). The start is the
+ * `from` date saved with the choice; older rows without it use the day they were saved.
+ */
+export function restWeeksOf(changes: { kind: string; created_at: string; payload?: unknown }[] | null | undefined): string[] {
+  const out = new Set<string>();
+  for (const ch of changes ?? []) {
+    if (ch.kind !== 'deload') continue;
+    const from = (ch.payload as { from?: unknown } | null | undefined)?.from;
+    const d = typeof from === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(from) ? from : String(ch.created_at).slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) out.add(d);
+  }
+  return [...out].sort();
+}
+
 /** Key sessions of the last 6 weeks logged with a pace: how often the athlete hit the plan's target. */
 export function executionOf(logs: LoggedSession[], today: string): import('./types').Execution | null {
   const since = new Date(today);

@@ -119,13 +119,15 @@ export interface Ctx {
   completed: Record<string, boolean>;
   morning: Record<string, number>;
   today?: string;
+  /** rest weeks the member accepted (restWeeksOf on plan_changes) */
+  restWeeks?: string[];
 }
 
 function planFor(c: Ctx) {
   const lang = langOf(c.row);
   const p = toProfile(c.row);
   const today = c.today ?? todayISO();
-  const weeks = generateSeason(p, { lang, flare: c.morning, today });
+  const weeks = generateSeason(p, { lang, flare: c.morning, today, restWeeks: c.restWeeks });
   return { lang, p: currentProfile(p, today), today, weeks };
 }
 
