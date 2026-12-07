@@ -4,7 +4,8 @@ seoTitle: "Faster sled push in HYROX: strength and tactics"
 description: Get faster on the sled push with heavy sled training, enough leg strength and little standing still. With rules, weights and a sample session.
 breadcrumb: Sled push
 order: 8
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-11-30
 translationOf: gids/sled-push-sneller
 answer: >-
   You get faster on the sled push by training heavier than race weight, by building enough leg strength and
@@ -20,7 +21,7 @@ summary:
 faq:
   - q: How heavy is the sled push in HYROX?
     a: According to the rulebook, 102 kg for Women Open, 152 kg for Men Open and Women Pro, and 202 kg for Men Pro. That includes the sled.
-  - q: How long does the sled push take on average?
+  - q: How long does the sled push take for recreational athletes?
     a: In the study by Brandt and colleagues with 11 recreational athletes in Open, the median was 2.1 minutes. It was one of the fastest stations.
   - q: Why is stopping on the sled push so expensive?
     a: Getting a stationary sled moving takes more force than keeping it rolling. In a measurement study, static friction was about 30% higher than dynamic friction.
@@ -28,25 +29,31 @@ faq:
     a: With heavy walking lunges with dumbbells or a barbell, or outside with 20-second hill sprints. Do try a real sled at least once before your race.
   - q: Which shoes do you use for the sled push?
     a: Shoes with good grip. HYROX itself recommends investing in them.
+  - q: How much time can the sled push take at a 1:15 goal time?
+    a: In a worked example from the quick check (Open Men, threshold pace 4:25/km, 16 weeks, stations at average level) it is 2:49. The top 100 PRO men took 2:26 in season 2024/25, with 202 kg.
 sources:
   - title: HYROX Singles Rulebook, season 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: HYROX – The Fitness Race
     url: https://hyrox.com/the-fitness-race/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-11-30
+  - title: Benchmrk, quick check (Open Men, threshold pace 4:25/km, goal 1:15:00, 16 weeks)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-11-30
+    note: Worked example using the app's rules (stations at average level), not a measurement.
   - title: Andre et al. (2013), Determination of friction and pulling forces during a weighted sled pull, J Strength Cond Res
     url: https://pubmed.ncbi.nlm.nih.gov/22964856/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
   - title: Cahill et al. (2020), Influence of resisted sled-push training on the sprint force-velocity profile, Scand J Med Sci Sports
     url: https://pubmed.ncbi.nlm.nih.gov/31742795/
-    accessed: 2026-10-22
+    accessed: 2026-11-30
 ---
 ## What are the rules and weights?
 
@@ -64,7 +71,16 @@ Anyone who leaves the lane or breaks another rule gets a warning first and then 
 
 For many people, more than at other stations. Brandt and colleagues (2025) found that the sled push took recreational athletes in Open a median of 2.1 minutes, one of the fastest stations. But Rappelt and colleagues (2026), who analysed seven seasons of Pro results, saw that strength stations such as the sleds cost slower athletes relatively a lot of extra time. Their conclusion: you need enough strength not to lose time at those stations. Beyond that, more maximal strength gives less and less.
 
-If you doubt whether your sled push is a weak point, look at your per-station prediction on [predicting your HYROX finish time](/en/predict-hyrox-finish-time).
+The sled push also stands apart at the PRO top. Among the top 100 PRO men it was the only station that did not get faster between season 2018/19 and 2024/25. And athletes with a similar finish time spread out most here: the rank reshuffling was 25.3 %, the highest of all segments.
+
+| Group | Weight | Sled push time |
+|---|---|---|
+| Worked example at 1:15, Open Men | 152 kg | 2:49 |
+| 11 recreational athletes, simulated race (median) | 102 or 152 kg | 2:08 |
+| Top 100 PRO men, season 2018/19 | 202 kg | 2:20 |
+| Top 100 PRO men, season 2024/25 | 202 kg | 2:26 |
+
+The worked example comes from the model behind the quick check (Open Men, threshold pace 4:25/km, goal 1:15:00, 16 weeks, stations at average level). It is an example, not a real athlete. If you doubt whether your sled push is a weak point, look at your per-station prediction on [predicting your HYROX finish time](/en/predict-hyrox-finish-time).
 
 ## Why must the sled keep rolling?
 
