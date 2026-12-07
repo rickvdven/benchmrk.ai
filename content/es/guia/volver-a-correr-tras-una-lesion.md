@@ -5,7 +5,7 @@ seoTitle: "Volver a correr tras una lesión, rumbo a HYROX"
 description: Mantén tu forma con bici o aquajogging, comprueba si tu gemelo está listo y progresa en 3 semanas caminando y corriendo. Siempre con tu fisio.
 breadcrumb: Volver tras lesión
 order: 14
-updated: 2026-10-22
+updated: 2026-12-07
 answer: >-
   Primero haz que un fisioterapeuta o médico evalúe tu lesión. Mientras tanto, mantén tu forma con bici,
   remo o aquajogging a la misma frecuencia cardiaca; en estudios, el tiempo en 3,2 km se mantuvo igual tras
@@ -28,34 +28,40 @@ faq:
     a: Benchmrk usa como prueba de vuelta que caminar, 20 a 25 elevaciones de gemelos a una pierna y 10 saltos a una pierna salgan sin dolor. Consúltalo siempre con tu fisioterapeuta.
   - q: ¿Cómo evitas que la lesión vuelva?
     a: Sigue entrenando la fuerza. En un metaanálisis, el entrenamiento de fuerza casi redujo a la mitad las lesiones por sobrecarga. En otro estudio, una lesión previa de gemelo aumentó bastante el riesgo de una nueva.
+  - q: ¿Estás listo para una carrera de HYROX cuando vuelves a correr 8 km?
+    a: No necesariamente. Una revisión de 2026 señala que también tienes que volver a tolerar las estaciones y correr justo después de una estación. Todavía no existen criterios de vuelta validados específicos para HYROX.
 sources:
   - title: Chittenden et al. (2026), Health problems in HYROX athletes – 12-week prospective cohort, Front Sports Act Living
     url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1937574/full
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Eyestone et al. (1993), Water running and cycling and 2-mile run performance, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/8427367/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Wilber et al. (1996), Water run training and maintenance of aerobic performance, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/8871917/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Tanaka (1994), Effects of cross-training, Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/7871294/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Silbernagel et al. (2007), Continued sports activity using a pain-monitoring model in Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/17307888/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Beyer et al. (2015), Heavy slow resistance versus eccentric training for Achilles tendinopathy, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/26018970/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Green et al. (2020), Return to play and recurrence after calf muscle strain injuries, Am J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/33030961/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Hébert-Losier et al. (2017), Reliability and normative values for the standing heel-rise test, Physiotherapy
     url: https://pubmed.ncbi.nlm.nih.gov/28886865/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
   - title: Lauersen et al. (2014), Exercise interventions to prevent sports injuries, Br J Sports Med
     url: https://pubmed.ncbi.nlm.nih.gov/24100287/
-    accessed: 2026-10-22
+    accessed: 2026-12-07
+  - title: El Kayali MKD, Neumann EM, Oehme S (2026). Musculoskeletal Demands, Injuries, Rehabilitation, and Return to Sport in HYROX Athletes. A Narrative Review. Sports (Basel) 14(11):528.
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13808228/
+    accessed: 2026-12-07
+    note: Texto completo leído, apartado 6.2 y figura 1.
 ---
 **Esto no es consejo médico.** Si tienes dolor, una lesión o dudas, haz que te evalúe un fisioterapeuta o un médico. Si sentiste un "disparo" o una "patada" en el gemelo, haz que descarten primero una rotura del tendón de Aquiles.
 
@@ -103,6 +109,25 @@ Paso a paso, en unas 3 semanas. Esta es la progresión que usa Benchmrk tras una
 | 3 | 30 a 40 min suaves + 4 progresivos relajados; umbral de vuelta con la mitad de las repeticiones |
 
 En la semana 3 haces las carreras de tu simulacro todavía a ritmo suave. El ritmo de carrera llega solo después. Con una lesión de gemelo o de Aquiles, Benchmrk quita las estaciones que cargan el gemelo, como el sled push, los lunges, los burpees y los wall balls, mientras la lesión siga activa. Lee también [sled push más rápido](/es/guia/sled-push-mas-rapido) para ver los sustitutos.
+
+## ¿Cuándo estás listo para las estaciones y un simulacro?
+
+Cuando las has recuperado paso a paso, no solo porque correr vuelve a funcionar. Todavía no existen criterios de vuelta validados específicos para HYROX. Así lo escriben El Kayali y sus colegas (2026) en una revisión para médicos deportivos. Proponen una vuelta en ocho pasos:
+
+| Paso | Qué vuelves a hacer |
+|---|---|
+| 1 | Función básica y rehabilitación de tu lesión |
+| 2 | Correr y entrenamiento de fuerza |
+| 3 | Estaciones de HYROX por separado |
+| 4 | Estaciones y carrera combinadas |
+| 5 | Entrenamiento de HYROX con fatiga |
+| 6 | Simulación parcial de carrera |
+| 7 | Una carrera completa |
+| 8 | De vuelta a tu nivel anterior o a tu tiempo objetivo |
+
+Los autores dan dos ejemplos. Puedes correr 8 km seguidos, pero todavía no hacer lunges con peso. O sacas buenos resultados en pruebas de fuerza aisladas, pero tienes molestias al correr justo después de una estación dura. Por eso correr por sí solo no demuestra que estés listo para una carrera. El orden tampoco es estricto: algunas estaciones pueden volver antes, según tu lesión.
+
+Es una propuesta, todavía no comprobada en estudios. Habla de los pasos con tu fisioterapeuta. Cómo volver a construir un simulacro lo explica [Crear un simulacro](/es/guia/crear-un-simulacro-hyrox).
 
 ## ¿Qué supone una lesión para tu carrera?
 
