@@ -174,6 +174,10 @@ export interface Session {
   extra?: boolean;
   /** extra session focus */
   extraFocus?: 'cardio' | 'strength' | 'mobility';
+  /** not a run: cycling outside, indoor bike / Zwift or another sport (extra cardio) */
+  sport?: 'bike' | 'bike_indoor' | 'other';
+  /** planned duration in minutes (sessions without km) */
+  minutes?: number;
   /** replaces the planned session (e.g. gym closed) */
   alt?: boolean;
   /** title of the session it replaces */

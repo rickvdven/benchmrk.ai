@@ -111,7 +111,7 @@ export function SessionDialog({
   const source = (s.sourceKey ? kd.find((k) => k.title.startsWith(s.sourceKey!)) : null) ?? (s.type === 'race' ? kd.find((k) => k.category === 'nutrition') : null) ?? kd.find((k) => k.category === srcCat[s.type]) ?? null;
   const future = s.date > today;
   const done = !!entry?.completed;
-  const runType = ['threshold', 'intervals', 'easy', 'long', 'sim'].includes(s.type);
+  const runType = ['threshold', 'intervals', 'easy', 'long', 'sim'].includes(s.type) && !s.sport;
   const [scanning, setScanning] = useState(false);
 
   /** Resize to ≤1600 px JPEG, store the photo, optionally read it with AI. */
