@@ -5,7 +5,8 @@ description: Taper de 2 semanas con menos volumen y el mismo ritmo. Qué dice el
 breadcrumb: Taper
 translationOf: gids/hyrox-taper
 order: 3
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-14
 answer: >-
   Haz el taper las últimas 2 semanas antes de tu carrera HYROX bajando el volumen y manteniendo el ritmo.
   En un metaanálisis de 27 estudios, un taper de 2 semanas con un 41 a 60 % menos de volumen funcionó mejor.
@@ -29,31 +30,33 @@ faq:
     a: Solo ligero. El último entrenamiento de fuerza duro cae en Benchmrk de 7 a 10 días antes de la carrera; después solo técnica ligera de estaciones, nada hasta el fallo.
   - q: ¿Cuánto mejoras con un taper?
     a: En una revisión de Mujika y Padilla, solía ser un 3 % aproximadamente, con un rango de 0,5 a 6 %.
+  - q: ¿Hay que hacer taper también para una carrera B?
+    a: En Benchmrk no. Una carrera B sustituye al simulacro de esa semana; el día antes tienes un shake-out corto, y los entrenamientos duros de los 2 días antes y después de la carrera pasan a ser rodajes suaves de 5 km. El taper de 2 semanas es para tu carrera A.
 sources:
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Mujika & Padilla (2003), Scientific bases for precompetition tapering strategies, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/12840640/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Wang et al. (2023), Effects of tapering on performance in endurance athletes, PLoS One
     url: https://pubmed.ncbi.nlm.nih.gov/37163550/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Vachon et al. (2021), Effects of tapering in team sports – meta-analysis, Eur J Sport Sci
     url: https://pubmed.ncbi.nlm.nih.gov/32172680/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Travis et al. (2020), Tapering and peaking maximal strength for powerlifting performance, Sports
     url: https://pubmed.ncbi.nlm.nih.gov/32917000/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: HYROX – Best HYROX Preparation
     url: https://hyrox.com/best-hyrox-preparation/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Burke et al. (2011), Carbohydrates for training and competition, J Sports Sci
     url: https://pubmed.ncbi.nlm.nih.gov/21660838/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
 ---
 ## ¿Cuánto dura un buen taper?
 
@@ -71,7 +74,7 @@ Sobre todo el volumen. La intensidad y el número de entrenamientos se mantienen
 | Volumen | Un 41 a 60 % menos funcionó mejor | Un 65 % aproximadamente, después un 40 % de tu volumen |
 | Intensidad | Mantenerla igual | Los tramos cortos a ritmo de carrera se quedan |
 | Número de entrenamientos | Mantenerlo igual o, como mucho, un 20 % menos aproximadamente | Carreras suaves cortas en vez de días de descanso extra |
-| Patrón | Bajar de forma gradual funciona mejor que de golpe | El volumen baja más en la semana de carrera |
+| Patrón | Bajar de forma gradual funcionó mejor que de golpe (Mujika y Padilla); en Wang ayudaron ambos | El volumen baja más en la semana de carrera |
 
 Mujika y Padilla (2003) describen un taper como una reducción gradual y no lineal de la carga. Según su revisión, un taper suele aportar un 3 % aproximadamente, con un rango de 0,5 a 6 %.
 
@@ -98,7 +101,11 @@ Corta, tranquila y con unos pocos tramos afilados. Un ejemplo de semana de carre
 | Vi | 20 min de shake-out con 4 × 20 s a ritmo de carrera, o descanso |
 | Sá | Carrera |
 
-La carrera larga, los intervalos y el simulacro se convierten en la semana de carrera en carreras suaves cortas. Así mantienes más o menos igual el número de entrenamientos mientras el volumen baja mucho.
+La carrera larga, los intervalos y el simulacro se convierten en la semana de carrera en carreras suaves cortas. Así mantienes más o menos igual el número de entrenamientos mientras el volumen baja mucho. Cómo calentar el propio día lo explica [calentamiento para HYROX](/es/guia/calentamiento-hyrox).
+
+## ¿Cómo haces el taper para una carrera B?
+
+Sin un taper completo; en Benchmrk ese es solo para tu carrera A. Una carrera B sustituye al simulacro de esa semana. La app aconseja correr los runs 1 a 4 con control y apretar a partir del run 5. El día antes tienes un shake-out de 20 minutos muy suave con 4 × 20 segundos a ritmo de carrera. Los entrenamientos duros de los 2 días antes y los 2 días después de la carrera pasan a ser rodajes suaves de 5 km. El día siguiente a la carrera es de recuperación: 30 minutos caminando o en bici suave, sin correr. Cómo planificar dos carreras está en la guía sobre dos carreras seguidas.
 
 ## ¿Qué comes antes y durante la carrera?
 
