@@ -4,7 +4,8 @@ seoTitle: "HYROX taper: how to handle the last 2 weeks | Benchmrk"
 description: Taper for 2 weeks, with less volume and the same pace. What research says, when your last sim and heavy strength fall, and what race week looks like.
 breadcrumb: Taper
 order: 3
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-14
 translationOf: gids/hyrox-taper
 answer: >-
   Taper the last 2 weeks before your HYROX race by lowering your volume and keeping your pace the same. In
@@ -28,31 +29,33 @@ faq:
     a: Only light. In Benchmrk the last heavy strength session falls 7 to 10 days before the race; after that only light station technique, nothing to failure.
   - q: How much better do you get from a taper?
     a: In a review by Mujika and Padilla it was usually about 3%, with a range of 0.5 to 6%.
+  - q: Do you also need to taper for a B race?
+    a: Not in Benchmrk. A B race replaces that week's sim; the day before you get a short shake-out, and hard sessions 2 days before and after the race become easy 5 km runs. The 2-week taper is for your A race.
 sources:
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Mujika & Padilla (2003), Scientific bases for precompetition tapering strategies, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/12840640/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Wang et al. (2023), Effects of tapering on performance in endurance athletes, PLoS One
     url: https://pubmed.ncbi.nlm.nih.gov/37163550/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Vachon et al. (2021), Effects of tapering in team sports – meta-analysis, Eur J Sport Sci
     url: https://pubmed.ncbi.nlm.nih.gov/32172680/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Travis et al. (2020), Tapering and peaking maximal strength for powerlifting performance, Sports
     url: https://pubmed.ncbi.nlm.nih.gov/32917000/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: HYROX – Best HYROX Preparation
     url: https://hyrox.com/best-hyrox-preparation/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Burke et al. (2011), Carbohydrates for training and competition, J Sports Sci
     url: https://pubmed.ncbi.nlm.nih.gov/21660838/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
 ---
 ## How long does a good taper last?
 
@@ -70,7 +73,7 @@ Mostly the volume. Intensity and the number of sessions stay as equal as possibl
 | Volume | 41 to 60% less worked best | About 65%, then 40% of your volume |
 | Intensity | Keep it the same | Short sections at race pace stay in |
 | Number of sessions | Keep it the same or at most about 20% fewer | Short easy runs instead of extra rest days |
-| Pattern | Gradual reduction works better than in one step | Volume drops further in race week |
+| Pattern | Gradual reduction worked better than one step (Mujika and Padilla); in Wang, both helped | Volume drops further in race week |
 
 Mujika and Padilla (2003) describe a taper as a gradual, non-linear reduction of training load. According to their review, a taper usually yields about 3%, with a range of 0.5 to 6%.
 
@@ -97,7 +100,11 @@ Short, easy and with a few sharp sections. An example of a race week in Benchmrk
 | Fri | 20 min shake-out with 4 × 20 s at race pace, or rest |
 | Sat | Race |
 
-The long run, the intervals and the sim become short, easy runs in race week. That way you keep the number of sessions about equal while the volume drops a lot.
+The long run, the intervals and the sim become short, easy runs in race week. That way you keep the number of sessions about equal while the volume drops a lot. How to warm up on the day itself is covered in [HYROX warm-up](/en/guide/hyrox-warm-up).
+
+## How do you taper for a B race?
+
+Not with a full taper; in Benchmrk that is only for your A race. A B race replaces that week's sim. The app advises running runs 1 to 4 under control and pushing on from run 5. The day before, you get a 20-minute shake-out, very easy, with 4 × 20 seconds at race pace. Hard sessions 2 days before and 2 days after the race become easy 5 km runs. The day after the race is for recovery: 30 minutes of walking or easy cycling, no running. Planning two races is a topic of its own.
 
 ## What do you eat before and during the race?
 
