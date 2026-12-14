@@ -4,7 +4,8 @@ seoTitle: "HYROX-Tapering: So gehst du die letzten 2 Wochen an"
 description: Tapering über 2 Wochen, mit weniger Umfang und gleichem Tempo. Was die Forschung sagt, wann deine letzte Sim und Kraft liegen und wie die Rennwoche läuft.
 breadcrumb: Tapering
 order: 3
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-14
 translationOf: gids/hyrox-taper
 answer: >-
   Mache in den letzten 2 Wochen vor deinem HYROX-Rennen Tapering, indem du den Umfang senkst und das Tempo
@@ -29,31 +30,33 @@ faq:
     a: Nur leicht. Das letzte harte Krafttraining liegt in Benchmrk 7 bis 10 Tage vor dem Rennen; danach nur leichte Stationstechnik, nichts bis zum Muskelversagen.
   - q: Wie viel besser wirst du durch ein Tapering?
     a: In einem Review von Mujika und Padilla waren es meist etwa 3 %, mit einer Streuung von 0,5 bis 6 %.
+  - q: Brauchst du auch vor einem B-Rennen ein Tapering?
+    a: In Benchmrk nicht. Ein B-Rennen ersetzt die Sim dieser Woche; am Tag davor bekommst du einen kurzen Shake-out, und harte Einheiten 2 Tage vor und nach dem Rennen werden zu lockeren Läufen von 5 km. Das Tapering über 2 Wochen ist für dein A-Rennen gedacht.
 sources:
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Mujika & Padilla (2003), Scientific bases for precompetition tapering strategies, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/12840640/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Wang et al. (2023), Effects of tapering on performance in endurance athletes, PLoS One
     url: https://pubmed.ncbi.nlm.nih.gov/37163550/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Vachon et al. (2021), Effects of tapering in team sports – meta-analysis, Eur J Sport Sci
     url: https://pubmed.ncbi.nlm.nih.gov/32172680/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Travis et al. (2020), Tapering and peaking maximal strength for powerlifting performance, Sports
     url: https://pubmed.ncbi.nlm.nih.gov/32917000/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: HYROX – Best HYROX Preparation
     url: https://hyrox.com/best-hyrox-preparation/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Burke et al. (2011), Carbohydrates for training and competition, J Sports Sci
     url: https://pubmed.ncbi.nlm.nih.gov/21660838/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
 ---
 ## Wie lange dauert ein gutes Tapering?
 
@@ -71,7 +74,7 @@ Vor allem den Umfang. Intensität und Anzahl der Trainings bleiben möglichst gl
 | Umfang | 41 bis 60 % weniger wirkte am besten | Etwa 65 %, danach 40 % deines Umfangs |
 | Intensität | Gleich halten | Kurze Abschnitte im Renntempo bleiben |
 | Anzahl der Trainings | Gleich halten oder höchstens etwa 20 % weniger | Kurze lockere Läufe statt zusätzlicher Ruhetage |
-| Muster | Schrittweises Reduzieren wirkt besser als in einem Schritt | Umfang sinkt in der Rennwoche weiter |
+| Muster | Schrittweises Reduzieren wirkte besser als in einem Schritt (Mujika und Padilla); bei Wang halfen beide | Umfang sinkt in der Rennwoche weiter |
 
 Mujika und Padilla (2003) beschreiben Tapering als schrittweise, nicht lineare Senkung der Belastung. Nach ihrem Review bringt ein Tapering meist etwa 3 %, mit einer Streuung von 0,5 bis 6 %.
 
@@ -98,7 +101,11 @@ Kurz, locker und mit ein paar scharfen Abschnitten. Ein Beispiel für eine Rennw
 | Fr | 20 Min Shake-out mit 4 × 20 s im Renntempo, oder Ruhe |
 | Sa | Rennen |
 
-Der Dauerlauf, die Intervalle und die Sim werden in der Rennwoche zu kurzen, lockeren Läufen. So hältst du die Anzahl der Trainings etwa gleich, während der Umfang deutlich sinkt.
+Der Dauerlauf, die Intervalle und die Sim werden in der Rennwoche zu kurzen, lockeren Läufen. So hältst du die Anzahl der Trainings etwa gleich, während der Umfang deutlich sinkt. Wie du dich am Renntag selbst aufwärmst, liest du in [HYROX-Aufwärmen](/de/ratgeber/hyrox-aufwaermen).
+
+## Wie machst du Tapering vor einem B-Rennen?
+
+Nicht mit einem kompletten Tapering; das gibt es in Benchmrk nur für dein A-Rennen. Ein B-Rennen ersetzt die Sim dieser Woche. Die App empfiehlt, Lauf 1 bis 4 kontrolliert zu laufen und ab Lauf 5 Druck zu machen. Am Tag davor bekommst du einen Shake-out von 20 Minuten, ganz locker, mit 4 × 20 Sekunden im Renntempo. Harte Einheiten 2 Tage vor und 2 Tage nach dem Rennen werden zu lockeren Läufen von 5 km. Der Tag nach dem Rennen dient der Erholung: 30 Minuten Gehen oder lockeres Radfahren, kein Laufen.
 
 ## Was isst du vor und während des Rennens?
 
