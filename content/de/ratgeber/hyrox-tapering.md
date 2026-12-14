@@ -105,7 +105,7 @@ Der Dauerlauf, die Intervalle und die Sim werden in der Rennwoche zu kurzen, loc
 
 ## Wie machst du Tapering vor einem B-Rennen?
 
-Nicht mit einem kompletten Tapering; das gibt es in Benchmrk nur für dein A-Rennen. Ein B-Rennen ersetzt die Sim dieser Woche. Die App empfiehlt, Lauf 1 bis 4 kontrolliert zu laufen und ab Lauf 5 Druck zu machen. Am Tag davor bekommst du einen Shake-out von 20 Minuten, ganz locker, mit 4 × 20 Sekunden im Renntempo. Harte Einheiten 2 Tage vor und 2 Tage nach dem Rennen werden zu lockeren Läufen von 5 km. Der Tag nach dem Rennen dient der Erholung: 30 Minuten Gehen oder lockeres Radfahren, kein Laufen. Die Planung von zwei Rennen kurz nacheinander ist ein Thema für sich.
+Nicht mit einem kompletten Tapering; das gibt es in Benchmrk nur für dein A-Rennen. Ein B-Rennen ersetzt die Sim dieser Woche. Die App empfiehlt, Lauf 1 bis 4 kontrolliert zu laufen und ab Lauf 5 Druck zu machen. Am Tag davor bekommst du einen Shake-out von 20 Minuten, ganz locker, mit 4 × 20 Sekunden im Renntempo. Harte Einheiten 2 Tage vor und 2 Tage nach dem Rennen werden zu lockeren Läufen von 5 km. Der Tag nach dem Rennen dient der Erholung: 30 Minuten Gehen oder lockeres Radfahren, kein Laufen.
 
 ## Was isst du vor und während des Rennens?
 

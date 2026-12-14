@@ -105,7 +105,7 @@ La carrera larga, los intervalos y el simulacro se convierten en la semana de ca
 
 ## ¿Cómo haces el taper para una carrera B?
 
-Sin un taper completo; en Benchmrk ese es solo para tu carrera A. Una carrera B sustituye al simulacro de esa semana. La app aconseja correr los runs 1 a 4 con control y apretar a partir del run 5. El día antes tienes un shake-out de 20 minutos muy suave con 4 × 20 segundos a ritmo de carrera. Los entrenamientos duros de los 2 días antes y los 2 días después de la carrera pasan a ser rodajes suaves de 5 km. El día siguiente a la carrera es de recuperación: 30 minutos caminando o en bici suave, sin correr. Cómo planificar dos carreras está en la guía sobre dos carreras seguidas.
+Sin un taper completo; en Benchmrk ese es solo para tu carrera A. Una carrera B sustituye al simulacro de esa semana. La app aconseja correr los runs 1 a 4 con control y apretar a partir del run 5. El día antes tienes un shake-out de 20 minutos muy suave con 4 × 20 segundos a ritmo de carrera. Los entrenamientos duros de los 2 días antes y los 2 días después de la carrera pasan a ser rodajes suaves de 5 km. El día siguiente a la carrera es de recuperación: 30 minutos caminando o en bici suave, sin correr.
 
 ## ¿Qué comes antes y durante la carrera?
 

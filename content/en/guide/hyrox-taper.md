@@ -104,7 +104,7 @@ The long run, the intervals and the sim become short, easy runs in race week. Th
 
 ## How do you taper for a B race?
 
-Not with a full taper; in Benchmrk that is only for your A race. A B race replaces that week's sim. The app advises running runs 1 to 4 under control and pushing on from run 5. The day before, you get a 20-minute shake-out, very easy, with 4 × 20 seconds at race pace. Hard sessions 2 days before and 2 days after the race become easy 5 km runs. The day after the race is for recovery: 30 minutes of walking or easy cycling, no running. Planning two races is a topic of its own.
+Not with a full taper; in Benchmrk that is only for your A race. A B race replaces that week's sim. The app advises running runs 1 to 4 under control and pushing on from run 5. The day before, you get a 20-minute shake-out, very easy, with 4 × 20 seconds at race pace. Hard sessions 2 days before and 2 days after the race become easy 5 km runs. The day after the race is for recovery: 30 minutes of walking or easy cycling, no running.
 
 ## What do you eat before and during the race?
 
