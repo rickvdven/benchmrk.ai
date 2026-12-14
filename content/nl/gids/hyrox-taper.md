@@ -6,7 +6,8 @@ breadcrumb: Taper
 order: 3
 topic: racedag
 stat: "41–60 %"
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-14
 answer: >-
   Taper de laatste 2 weken voor je HYROX-race door je volume te verlagen en je tempo gelijk te houden. In
   een meta-analyse van 27 studies werkte een taper van 2 weken met 41 tot 60 % minder volume het best.
@@ -29,31 +30,33 @@ faq:
     a: Alleen licht. De laatste zware krachttraining valt in Benchmrk 7 tot 10 dagen voor de race; daarna alleen lichte stationtechniek, niets tot falen.
   - q: Hoeveel beter word je van een taper?
     a: In een review van Mujika en Padilla was dat meestal ongeveer 3 %, met een spreiding van 0,5 tot 6 %.
+  - q: Moet je ook tapen voor een B-race?
+    a: In Benchmrk niet. Een B-race vervangt de sim van die week; de dag ervoor krijg je een korte shake-out, en zware trainingen 2 dagen voor en na de race worden rustige loopjes van 5 km. De taper van 2 weken is er voor je A-race.
 sources:
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Mujika & Padilla (2003), Scientific bases for precompetition tapering strategies, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/12840640/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Wang et al. (2023), Effects of tapering on performance in endurance athletes, PLoS One
     url: https://pubmed.ncbi.nlm.nih.gov/37163550/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Vachon et al. (2021), Effects of tapering in team sports – meta-analysis, Eur J Sport Sci
     url: https://pubmed.ncbi.nlm.nih.gov/32172680/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Travis et al. (2020), Tapering and peaking maximal strength for powerlifting performance, Sports
     url: https://pubmed.ncbi.nlm.nih.gov/32917000/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: HYROX – Best HYROX Preparation
     url: https://hyrox.com/best-hyrox-preparation/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Burke et al. (2011), Carbohydrates for training and competition, J Sports Sci
     url: https://pubmed.ncbi.nlm.nih.gov/21660838/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
 ---
 ## Hoe lang duurt een goede taper?
 
@@ -71,7 +74,7 @@ Vooral het volume. De intensiteit en het aantal trainingen blijven zoveel mogeli
 | Volume | 41 tot 60 % minder werkte het best | Ongeveer 65 %, daarna 40 % van je volume |
 | Intensiteit | Gelijk houden | Korte stukken op racetempo blijven |
 | Aantal trainingen | Gelijk houden of hooguit ongeveer 20 % minder | Korte rustige loopjes in plaats van extra rustdagen |
-| Patroon | Geleidelijk afbouwen werkt beter dan in één stap | Volume daalt verder in de raceweek |
+| Patroon | Geleidelijk afbouwen werkte beter dan in één stap (Mujika en Padilla); bij Wang hielpen beide | Volume daalt verder in de raceweek |
 
 Mujika en Padilla (2003) beschrijven een taper als een geleidelijke, niet-lineaire verlaging van de belasting. Volgens hun review levert een taper meestal ongeveer 3 % op, met een spreiding van 0,5 tot 6 %.
 
@@ -98,7 +101,11 @@ Kort, rustig en met een paar scherpe stukken. Een voorbeeld van een raceweek in 
 | Vr | 20 min shake-out met 4 × 20 s op racetempo, of rust |
 | Za | Race |
 
-De duurloop, de intervallen en de sim worden in de raceweek korte, rustige loopjes. Zo houd je het aantal trainingen ongeveer gelijk terwijl het volume flink daalt.
+De duurloop, de intervallen en de sim worden in de raceweek korte, rustige loopjes. Zo houd je het aantal trainingen ongeveer gelijk terwijl het volume flink daalt. Hoe je op de dag zelf opwarmt, lees je in [warming-up voor HYROX](/nl/gids/warming-up-voor-hyrox).
+
+## Hoe taper je voor een B-race?
+
+Niet met een volledige taper; die is in Benchmrk alleen voor je A-race. Een B-race vervangt de sim van die week. De app adviseert run 1 tot 4 beheerst te lopen en vanaf run 5 door te duwen. De dag ervoor krijg je een shake-out van 20 minuten heel rustig met 4 × 20 seconden op racetempo. Zware trainingen 2 dagen voor en 2 dagen na de race worden rustige loopjes van 5 km. De dag na de race is herstel: 30 minuten wandelen of rustig fietsen, niet hardlopen. Hoe je twee races plant, staat in [twee races kort na elkaar](/nl/gids/twee-races-kort-na-elkaar).
 
 ## Wat eet je voor en tijdens de race?
 
