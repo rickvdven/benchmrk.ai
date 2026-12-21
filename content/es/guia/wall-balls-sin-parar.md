@@ -5,7 +5,8 @@ seoTitle: "Wall balls HYROX: cómo hacerlos sin parar | Benchmrk"
 description: "Los wall balls son la última y más dura estación. Así superas las 100 repeticiones: conoce las reglas, elige series fijas y entrénalas con fatiga."
 breadcrumb: Wall balls
 order: 11
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-21
 answer: >-
   Superas los 100 wall balls eligiendo series fijas y manteniéndolas desde la primera serie, con pausas
   cortas y planificadas. No empieces con una sola serie grande. Los wall balls van al final, y en un estudio
@@ -17,7 +18,7 @@ summary:
   - El momento más duro de la carrera, con la mayor dispersión de tiempos.
   - Elige series fijas y pausas cortas y planificadas.
   - Entrena los wall balls después de correr, no solo con frescura.
-  - Aquí no se permite el magnesio.
+  - Con un objetivo de 1:15 cuestan 5:10 en un ejemplo de cálculo, el tiempo de estación más largo.
 faq:
   - q: ¿Cuánto pesa el balón de wall ball en HYROX?
     a: Según el rulebook, 4 kg en Women Open, 6 kg en Men Open y Women Pro, y 9 kg en Men Pro. Las mujeres lanzan a una diana a 2,70 m y los hombres a 3,00 m.
@@ -29,19 +30,28 @@ faq:
     a: No. El magnesio solo se permite en el sled pull y en el farmers carry. Usarlo en los wall balls cuesta 2 minutos de penalización.
   - q: ¿Por qué son tan duros los wall balls?
     a: Llegan después de 7 kilómetros y 7 estaciones. En el primer estudio sobre HYROX, la frecuencia cardiaca, el lactato y el esfuerzo percibido fueron allí los más altos de toda la carrera.
+  - q: ¿Cuánto tiempo pueden costar los wall balls con un objetivo de 1:15?
+    a: En un ejemplo de cálculo del check rápido (Open Men, ritmo umbral 4:25/km, 16 semanas) son 5:10. Como comparación, el top 100 de hombres PRO tardó de media 3:55 en la temporada 2024/25, con un balón de 9 kg.
 sources:
   - title: HYROX Singles Rulebook, temporada 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Revisados de nuevo 8.8 Wall Balls, Wall Ball Penalty Protocol y 4.1 (pesos por división).
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Texto completo releído, método (número de wall balls por sexo) y resultados.
   - title: HYROX Sports Science Report 2025 (análisis de datos de Duffuler)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Texto completo leído, tabla 1 (cambio de posición), tablas 2 y 3 (top 100 hombres y mujeres).
+  - title: Benchmrk, check rápido (Open Men, ritmo umbral 4:25/km, objetivo 1:15:00, 16 semanas)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-12-21
+    note: Ejemplo de cálculo con las reglas de la app (estaciones a nivel medio), no una medición.
 ---
 ## ¿Cuáles son las reglas de los wall balls?
 
@@ -66,9 +76,23 @@ Todos los pesos por división están en [HYROX Open o Pro](/es/guia/hyrox-open-o
 
 ## ¿Por qué son tan duros los wall balls?
 
-Porque son la última estación y los empiezas con la frecuencia cardiaca alta. En el estudio de Brandt y colaboradores (2025), la frecuencia cardiaca, el lactato y el esfuerzo percibido fueron los más altos de toda la carrera en los wall balls. La frecuencia cardiaca máxima fue allí una mediana de 183 pulsaciones por minuto, el lactato 8,5 mmol/l y el esfuerzo percibido 18 en la escala de Borg de 6 a 20.
+Porque son la última estación y los empiezas con la frecuencia cardiaca alta. En el estudio de Brandt y colaboradores (2025), la frecuencia cardiaca, el lactato y el esfuerzo percibido fueron los más altos de toda la carrera en los wall balls. La frecuencia cardiaca máxima fue allí una mediana de 183 pulsaciones por minuto, el lactato 8,5 mmol/l y el esfuerzo percibido 18 en la escala de Borg de 6 a 20. Ojo: en esa carrera simulada, los hombres hicieron 100 wall balls con 6 kg y las mujeres 75 con 4 kg.
 
-También es la estación donde las diferencias son mayores. En un análisis de datos de más de 14.000 resultados de Open hombres, de 15 carreras de 2024 y 2025, los wall balls tuvieron la mayor dispersión: una desviación estándar de 2,02 minutos. Los wall balls también estaban muy relacionados con el tiempo final. Rappelt y colaboradores (2026) vieron, en siete temporadas de resultados Pro, que los wall balls estaban entre las estaciones donde más cambió la posición respecto a la clasificación final.
+También es la estación donde las diferencias son mayores. En un análisis de datos de más de 14.000 resultados de Open hombres, de 15 carreras de 2024 y 2025, los wall balls tuvieron la mayor dispersión: una desviación estándar de 2,02 minutos. Los wall balls también estaban muy relacionados con el tiempo final. Rappelt y colaboradores (2026) vieron, en siete temporadas de resultados PRO, que los wall balls estaban siempre entre las estaciones donde la posición cambiaba mucho respecto a la clasificación final. En los tramos de carrera a pie, ese cambio fue el menor.
+
+## ¿Cuánto tiempo cuestan los wall balls con 1:15?
+
+Unos 5 minutos. En un ejemplo de cálculo del check rápido de Benchmrk (Open Men, ritmo umbral 4:25/km, objetivo 1:15:00, 16 semanas, fecha 21 de diciembre de 2026) es el tiempo de estación más largo de la carrera. Es un ejemplo, no un atleta real.
+
+| Grupo | Wall balls | Balón |
+|---|---|---|
+| Ejemplo 1:15, tras 16 semanas | 5:10 | 6 kg |
+| Ejemplo 1:15, si compitieras hoy | 5:30 | 6 kg |
+| Top 100 mujeres PRO, 2024/25 | 3:59 | 6 kg |
+| Top 100 hombres PRO, 2024/25 | 3:55 | 9 kg |
+| Top 100 hombres PRO, 2018/19 | 6:06 | 9 kg |
+
+El top 100 de hombres PRO fue 2:11 más rápido en esta estación en siete temporadas. Rappelt y colaboradores vieron también que un tiempo lento en las estaciones de fuerza, entre ellas los wall balls, pesa más en el tiempo final de los atletas más lentos.
 
 ## ¿Cómo repartes las 100 repeticiones?
 
