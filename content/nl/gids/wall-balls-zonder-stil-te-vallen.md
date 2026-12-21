@@ -6,7 +6,8 @@ breadcrumb: Wall balls
 order: 11
 topic: stations
 stat: "100 ×"
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-21
 answer: >-
   Je komt door de 100 wall balls door vaste sets te kiezen en die vanaf de eerste set aan te houden, met
   korte, geplande pauzes. Begin niet met één grote set. De wall balls komen als laatste, en in onderzoek
@@ -18,7 +19,7 @@ summary:
   - Het zwaarste moment van de race, met de grootste spreiding in tijd.
   - Kies vaste sets en korte, geplande pauzes.
   - Train wall balls na lopen, niet alleen fris.
-  - Krijt is hier niet toegestaan.
+  - Bij een doeltijd van 1:15 kosten ze in een rekenvoorbeeld 5:10, de langste stationtijd.
 faq:
   - q: Hoe zwaar is de wall ball in HYROX?
     a: Volgens het rulebook 4 kg bij Women Open, 6 kg bij Men Open en Women Pro, en 9 kg bij Men Pro. Vrouwen gooien naar een doel op 2,70 m, mannen op 3,00 m.
@@ -30,19 +31,28 @@ faq:
     a: Nee. Krijt is alleen toegestaan bij de sled pull en de farmers carry. Krijt bij de wall balls kost 2 minuten straf.
   - q: Waarom zijn de wall balls zo zwaar?
     a: Ze komen na 7 kilometer en 7 stations. In de eerste HYROX-studie waren hartslag, lactaat en ervaren inspanning daar het hoogst van de hele race.
+  - q: Hoeveel tijd mogen de wall balls kosten bij een doeltijd van 1:15?
+    a: In een rekenvoorbeeld uit de snelle check (Open Men, drempeltempo 4:25/km, 16 weken) is dat 5:10. Ter vergelijking, de top 100 van PRO-mannen deed er in seizoen 2024/25 gemiddeld 3:55 over, met een bal van 9 kg.
 sources:
   - title: HYROX Singles Rulebook, seizoen 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: 8.8 Wall Balls, Wall Ball Penalty Protocol en 4.1 (gewichten per divisie) opnieuw gecontroleerd.
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Volledige tekst opnieuw gelezen, methode (aantal wall balls per geslacht) en resultaten.
   - title: HYROX Sports Science Report 2025 (data-analyse Duffuler)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Volledige tekst gelezen, tabel 1 (rangverschuiving), tabel 2 en 3 (top 100 mannen en vrouwen).
+  - title: Benchmrk, snelle check (Open Men, drempeltempo 4:25/km, doel 1:15:00, 16 weken)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-12-21
+    note: Rekenvoorbeeld met de regels van de app (stations op gemiddeld niveau), geen meting.
 ---
 ## Wat zijn de regels van de wall balls?
 
@@ -67,9 +77,23 @@ Alle gewichten per divisie staan in [Open of Pro](/nl/gids/open-of-pro). Een her
 
 ## Waarom zijn de wall balls zo zwaar?
 
-Omdat ze het laatste station zijn, en je ze met een hoge hartslag begint. In de studie van Brandt en collega's (2025) lagen hartslag, lactaat en ervaren inspanning bij de wall balls het hoogst van de hele race. De maximale hartslag was er mediaan 183 slagen per minuut, het lactaat 8,5 mmol/l en de ervaren inspanning 18 op de Borg-schaal van 6 tot 20.
+Omdat ze het laatste station zijn, en je ze met een hoge hartslag begint. In de studie van Brandt en collega's (2025) lagen hartslag, lactaat en ervaren inspanning bij de wall balls het hoogst van de hele race. De maximale hartslag was er mediaan 183 slagen per minuut, het lactaat 8,5 mmol/l en de ervaren inspanning 18 op de Borg-schaal van 6 tot 20. Let op: in die gesimuleerde race deden de mannen 100 wall balls met 6 kg, de vrouwen 75 met 4 kg.
 
-Het is ook het station waar de verschillen het grootst zijn. In een data-analyse van ruim 14.000 uitslagen in Open mannen, uit 15 races in 2024 en 2025, hadden de wall balls de grootste spreiding: een standaardafwijking van 2,02 minuten. Wall balls hingen ook sterk samen met de eindtijd. Rappelt en collega's (2026) zagen in zeven seizoenen Pro-uitslagen dat de wall balls bij de stations hoorden waar de plaatsing het meest verschoof ten opzichte van de eindstand.
+Het is ook het station waar de verschillen het grootst zijn. In een data-analyse van ruim 14.000 uitslagen in Open mannen, uit 15 races in 2024 en 2025, hadden de wall balls de grootste spreiding: een standaardafwijking van 2,02 minuten. Wall balls hingen ook sterk samen met de eindtijd. Rappelt en collega's (2026) zagen in zeven seizoenen PRO-uitslagen dat de wall balls steeds bij de stations hoorden waar de plaatsing sterk verschoof ten opzichte van de eindstand. Bij het lopen was die verschuiving het kleinst.
+
+## Hoeveel tijd kosten de wall balls bij 1:15?
+
+Ongeveer 5 minuten. In een rekenvoorbeeld uit de snelle check van Benchmrk (Open Men, drempeltempo 4:25/km, doel 1:15:00, 16 weken, peildatum 21 december 2026) is het de langste stationtijd van de race. Dit is een voorbeeld, geen echte atleet.
+
+| Groep | Wall balls | Bal |
+|---|---|---|
+| Rekenvoorbeeld 1:15, na 16 weken | 5:10 | 6 kg |
+| Rekenvoorbeeld 1:15, als je vandaag zou racen | 5:30 | 6 kg |
+| Top 100 PRO-vrouwen, 2024/25 | 3:59 | 6 kg |
+| Top 100 PRO-mannen, 2024/25 | 3:55 | 9 kg |
+| Top 100 PRO-mannen, 2018/19 | 6:06 | 9 kg |
+
+De top 100 van PRO-mannen werd in zeven seizoenen 2:11 sneller op dit station. Rappelt en collega's zagen ook dat een trage tijd op de krachtstations, waaronder de wall balls, bij tragere atleten het zwaarst doorwerkt in de eindtijd. Het budget voor alle stations staat in [stationtijden bij 1:15](/nl/gids/stationtijden-bij-1-15).
 
 ## Hoe verdeel je de 100 herhalingen?
 
