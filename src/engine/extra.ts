@@ -11,6 +11,8 @@ import type { Lang, Profile, Session, Station, Week } from './types';
 
 export type ExtraFocus = 'coach' | 'cardio' | 'strength' | 'mobility' | 'recovery';
 export type ExtraAdvice = 'go' | 'caution' | 'rest';
+/** what the athlete wants to do for extra cardio; without a choice the coach picks (running or ergs) */
+export type CardioMode = 'run' | 'bike' | 'bike_indoor' | 'other';
 export interface ExtraSuggestion {
   advice: ExtraAdvice;
   reasons: string[];
@@ -28,6 +30,12 @@ const HARD = ['threshold', 'intervals', 'sim', 'race'];
 type Dict = Record<string, string>;
 const T: Record<Lang, Dict> = {
   en: {
+    bikeTitle: "Bike ride outside · {min} min zone 2",
+    bikeDesc: "Steady ride in zone 2: HR ≤ {cap}. Flat or rolling route, light gear, cadence 85–95. You can talk the whole way. Aerobic work without the impact of running.",
+    bikeInTitle: "Indoor bike / Zwift · {min} min zone 2",
+    bikeInDesc: "Indoor bike or Zwift in zone 2: HR ≤ {cap}. Pick a flat route or an endurance workout; no race or group ride that pulls you above your cap. Cadence 85–95, fan on, drink 0.5–0.75 l per hour.",
+    otherTitle: "Other cardio · {min} min zone 2",
+    otherDesc: "Your choice: rower, SkiErg, swimming, cross trainer, … Keep it in zone 2: HR ≤ {cap}, an effort you can talk at.",
     whyStrength: "Your week has {n} strength moment(s). 2×/week improves running economy (2–8 %) and cuts injuries (Blagrove 2018; Lauersen 2014) – so strength gives you the most.",
     whyRun: "Your projected run pace is {s} s/km behind your goal: extra easy kilometres are the cheapest gain.",
     whyStation: "Your runs are on track; the biggest gain is in {st}.",
@@ -67,6 +75,12 @@ const T: Record<Lang, Dict> = {
     mobDesc: '• 5 min easy walk or spin\n• Hip flexor stretch 2 × 45 s each side\n• Calf stretch straight + bent knee 2 × 45 s\n• Hamstring floss 2 × 10\n• Thoracic rotations 2 × 8 each side\n• Pigeon / 90-90 hips 2 × 45 s\n• Foam roll quads, calves, upper back',
   },
   nl: {
+    bikeTitle: "Fietsen buiten · {min} min zone 2",
+    bikeDesc: "Rustige rit in zone 2: HS ≤ {cap}. Vlak of licht glooiend parcours, licht verzet, cadans 85–95. Je kunt de hele rit praten. Aerobe training zonder de impact van hardlopen.",
+    bikeInTitle: "Binnenfiets / Zwift · {min} min zone 2",
+    bikeInDesc: "Binnenfiets of Zwift in zone 2: HS ≤ {cap}. Kies een vlakke route of een duurtraining; geen race of groepsrit die je boven je grens trekt. Cadans 85–95, ventilator aan, drink 0,5–0,75 l per uur.",
+    otherTitle: "Andere cardio · {min} min zone 2",
+    otherDesc: "Jij kiest: roeien, SkiErg, zwemmen, crosstrainer, … Houd het in zone 2: HS ≤ {cap}, een tempo waarop je kunt praten.",
     whyStrength: "Je week heeft {n} krachtmoment(en). 2×/week verbetert je loopeconomie (2–8 %) en verlaagt blessures (Blagrove 2018; Lauersen 2014) – kracht levert je nu het meest op.",
     whyRun: "Je verwachte looptempo ligt {s} s/km achter op je doel: extra rustige kilometers zijn de goedkoopste winst.",
     whyStation: "Je runs liggen op schema; de meeste winst zit in {st}.",
@@ -106,6 +120,12 @@ const T: Record<Lang, Dict> = {
     mobDesc: '• 5 min rustig wandelen of fietsen\n• Heupbuigers rekken 2 × 45 s per kant\n• Kuiten rekken gestrekt + gebogen knie 2 × 45 s\n• Hamstring floss 2 × 10\n• Thoracale rotaties 2 × 8 per kant\n• Pigeon / 90-90 heupen 2 × 45 s\n• Foamrollen bovenbenen, kuiten, bovenrug',
   },
   de: {
+    bikeTitle: "Radfahren draußen · {min} Min. Zone 2",
+    bikeDesc: "Ruhige Fahrt in Zone 2: HF ≤ {cap}. Flache oder leicht wellige Strecke, leichter Gang, Trittfrequenz 85–95. Du kannst die ganze Zeit reden. Aerobes Training ohne die Stoßbelastung des Laufens.",
+    bikeInTitle: "Indoor-Rad / Zwift · {min} Min. Zone 2",
+    bikeInDesc: "Indoor-Rad oder Zwift in Zone 2: HF ≤ {cap}. Wähle eine flache Strecke oder ein Ausdauer-Workout; kein Rennen und keine Gruppenfahrt, die dich über deine Grenze zieht. Trittfrequenz 85–95, Ventilator an, 0,5–0,75 l pro Stunde trinken.",
+    otherTitle: "Anderes Cardio · {min} Min. Zone 2",
+    otherDesc: "Deine Wahl: Rudern, SkiErg, Schwimmen, Crosstrainer, … Bleib in Zone 2: HF ≤ {cap}, ein Tempo, bei dem du reden kannst.",
     whyStrength: "Deine Woche hat {n} Krafteinheit(en). 2×/Woche verbessert die Laufökonomie (2–8 %) und senkt Verletzungen (Blagrove 2018; Lauersen 2014) – Kraft bringt dir jetzt am meisten.",
     whyRun: "Dein erwartetes Lauftempo liegt {s} s/km hinter deinem Ziel: zusätzliche lockere Kilometer sind der günstigste Gewinn.",
     whyStation: "Deine Läufe sind im Plan; der größte Gewinn liegt bei {st}.",
@@ -145,6 +165,12 @@ const T: Record<Lang, Dict> = {
     mobDesc: '• 5 Min. lockeres Gehen oder Radeln\n• Hüftbeuger dehnen 2 × 45 s pro Seite\n• Waden dehnen gestreckt + gebeugt 2 × 45 s\n• Hamstring Floss 2 × 10\n• BWS-Rotationen 2 × 8 pro Seite\n• Taube / 90-90 Hüfte 2 × 45 s\n• Faszienrolle Oberschenkel, Waden, oberer Rücken',
   },
   es: {
+    bikeTitle: "Bici en exterior · {min} min zona 2",
+    bikeDesc: "Salida tranquila en zona 2: FC ≤ {cap}. Ruta llana u ondulada, desarrollo suave, cadencia 85–95. Puedes hablar todo el rato. Trabajo aeróbico sin el impacto de correr.",
+    bikeInTitle: "Bici indoor / Zwift · {min} min zona 2",
+    bikeInDesc: "Bici indoor o Zwift en zona 2: FC ≤ {cap}. Elige una ruta llana o un entreno de resistencia; nada de carreras ni grupetas que te suban por encima del límite. Cadencia 85–95, ventilador encendido, bebe 0,5–0,75 l por hora.",
+    otherTitle: "Otro cardio · {min} min zona 2",
+    otherDesc: "Tú eliges: remo, SkiErg, natación, elíptica, … Mantente en zona 2: FC ≤ {cap}, un ritmo al que puedas hablar.",
     raceClose: 'Carrera en {n} día(s): entrenar extra ahora cuesta frescura y no aporta nada.',
     stiff: 'Rigidez matinal {n}/10 hoy — tus tejidos piden recuperación, no carga.',
     fatigue: 'RPE media {n} en los últimos 7 días: ya acumulas bastante fatiga.',
@@ -168,6 +194,12 @@ const T: Record<Lang, Dict> = {
     mobDesc: '• 5 min caminar o bici suave\n• Flexores de cadera 2 × 45 s por lado\n• Gemelos rodilla recta + flexionada 2 × 45 s\n• Hamstring floss 2 × 10\n• Rotaciones torácicas 2 × 8 por lado\n• Paloma / 90-90 cadera 2 × 45 s\n• Foam roller cuádriceps, gemelos, espalda alta',
   },
   ko: {
+    bikeTitle: "야외 자전거 · {min}분 2존",
+    bikeDesc: "2존에서 꾸준히 라이딩: 심박 ≤ {cap}. 평지나 완만한 코스, 가벼운 기어, 케이던스 85–95. 내내 대화할 수 있는 강도. 달리기의 충격 없이 유산소 훈련.",
+    bikeInTitle: "실내 자전거 / Zwift · {min}분 2존",
+    bikeInDesc: "실내 자전거 또는 Zwift 2존: 심박 ≤ {cap}. 평지 코스나 지구력 워크아웃을 선택하고, 상한을 넘게 만드는 레이스나 그룹 라이드는 피하세요. 케이던스 85–95, 선풍기 켜기, 시간당 0.5–0.75 l 마시기.",
+    otherTitle: "기타 유산소 · {min}분 2존",
+    otherDesc: "선택: 로잉, SkiErg, 수영, 크로스 트레이너 등. 2존 유지: 심박 ≤ {cap}, 대화할 수 있는 강도.",
     raceClose: '레이스까지 {n}일: 지금 추가 훈련은 컨디션만 떨어뜨리고 얻는 것이 없습니다.',
     stiff: '오늘 아침 뻣뻣함 {n}/10 — 몸이 부하가 아닌 회복을 원합니다.',
     fatigue: '최근 7일 평균 RPE {n}: 이미 피로가 많이 쌓여 있습니다.',
@@ -205,6 +237,8 @@ export interface ExtraContext {
   lang: Lang;
   /** where the extra session would happen */
   place?: Place | null;
+  /** cardio focus: running, cycling outside, indoor bike / Zwift or another sport */
+  cardio?: CardioMode;
 }
 
 /** Rough load of a session: minutes × intensity (session-RPE style), for the weekly budget. */
@@ -219,7 +253,7 @@ export function sessionLoad(x: Session, T: number): number {
     case 'long':
       return runMin(x.km, 1.25) * 1.1;
     case 'easy':
-      return x.km ? runMin(x.km) : 40;
+      return x.km ? runMin(x.km) : x.minutes ? x.minutes : 40;
     case 'strength':
       return 50 * 1.2;
     case 'wod':
@@ -320,6 +354,13 @@ export function suggestExtra(date: string, focusIn: ExtraFocus, c: ExtraContext)
     if (has('foamroller') || !c.place) lines.push('• ' + tr(lang, 'recFoam'));
     lines.push('• ' + tr(lang, 'recMob'), tr(lang, 'mobDesc'));
     session = { ...base, extraFocus: 'mobility', type: 'recovery', title: tr(lang, 'recTitle', { min: has('sauna') ? 45 : 30 }), description: lines.join('\n'), hrCap: z1, sourceKey: 'Walsh' };
+  } else if (focus === 'cardio' && focusIn === 'cardio' && c.cardio && c.cardio !== 'run') {
+    // cycling (outside or indoor / Zwift) or another sport in zone 2: no running impact, so also fine with a running injury
+    const easy = advice === 'go';
+    const m = c.cardio;
+    const min = m === 'bike' ? (easy ? 75 : 45) : m === 'bike_indoor' ? (easy ? 60 : 40) : easy ? 45 : 30;
+    const k = m === 'bike' ? 'bike' : m === 'bike_indoor' ? 'bikeIn' : 'other';
+    session = { ...base, type: 'easy', sport: m, title: tr(lang, `${k}Title`, { min }), description: tr(lang, `${k}Desc`, { cap: z2 }), hrCap: z2, minutes: min };
   } else if (focus === 'cardio') {
     if (inj.runLoad === 'now') {
       caution.push(tr(lang, 'injury'));
@@ -327,7 +368,7 @@ export function suggestExtra(date: string, focusIn: ExtraFocus, c: ExtraContext)
     } else if (advice !== 'go') {
       const km = Math.max(4, Math.min(6, Math.round(weekKm * 0.12)));
       session = { ...base, type: 'easy', title: tr(lang, 'cardioShortTitle', { km }), description: tr(lang, 'cardioShortDesc', { km, cap: z2 }), hrCap: z2, km };
-    } else if (a.archetype === 'fast_runner' && (!c.place || has('rower') || has('skierg'))) {
+    } else if (c.cardio !== 'run' && a.archetype === 'fast_runner' && (!c.place || has('rower') || has('skierg'))) {
       // runners already have the running engine; ergs add aerobic work without extra impact
       session = { ...base, type: 'easy', title: tr(lang, 'ergTitle'), description: tr(lang, 'ergDesc', { cap: z2 }), hrCap: z2 };
     } else {
