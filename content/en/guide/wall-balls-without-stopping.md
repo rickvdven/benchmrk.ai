@@ -4,7 +4,8 @@ seoTitle: "Wall balls in HYROX: how not to stall | Benchmrk"
 description: "The wall balls are the last and hardest station. To get through 100 reps: know the rules, pick fixed sets and train them fatigued."
 breadcrumb: Wall balls
 order: 11
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-21
 translationOf: gids/wall-balls-zonder-stil-te-vallen
 answer: >-
   You get through the 100 wall balls by choosing fixed sets and holding them from the first set, with
@@ -17,7 +18,7 @@ summary:
   - The hardest moment of the race, with the biggest spread in time.
   - Pick fixed sets and short, planned breaks.
   - Train wall balls after running, not only fresh.
-  - Chalk is not allowed here.
+  - At a goal time of 1:15, they take 5:10 in a worked example, the longest station time.
 faq:
   - q: How heavy is the wall ball in HYROX?
     a: According to the rulebook, 4 kg for Women Open, 6 kg for Men Open and Women Pro, and 9 kg for Men Pro. Women throw at a target at 2.70 m, men at 3.00 m.
@@ -29,19 +30,28 @@ faq:
     a: No. Chalk is only allowed at the sled pull and the farmers carry. Chalk at the wall balls costs a 2-minute penalty.
   - q: Why are the wall balls so hard?
     a: They come after 7 kilometres and 7 stations. In the first HYROX study, heart rate, lactate and perceived effort were highest there of the whole race.
+  - q: How much time can the wall balls take at a goal time of 1:15?
+    a: In a worked example from the quick check (Open Men, threshold pace 4:25/km, 16 weeks), that is 5:10. For comparison, the top 100 PRO men took 3:55 on average in season 2024/25, with a 9 kg ball.
 sources:
   - title: HYROX Singles Rulebook, season 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: 8.8 Wall Balls, Wall Ball Penalty Protocol and 4.1 (weights per division) checked again.
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Full text read again, methods (number of wall balls per sex) and results.
   - title: HYROX Sports Science Report 2025 (data analysis by Duffuler)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-21
   - title: Rappelt et al. (2026), Longitudinal performance development in PRO and ELITE HYROX competitions, Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1847569/full
-    accessed: 2026-10-22
+    accessed: 2026-12-21
+    note: Full text read, table 1 (rank shift), tables 2 and 3 (top 100 men and women).
+  - title: Benchmrk, quick check (Open Men, threshold pace 4:25/km, goal 1:15:00, 16 weeks)
+    url: https://benchmrk.ai/#check
+    accessed: 2026-12-21
+    note: Worked example with the app's rules (stations at average level), not a measurement.
 ---
 ## What are the rules of the wall balls?
 
@@ -66,9 +76,23 @@ All weights per division are in [Open or Pro](/en/guide/hyrox-open-vs-pro). A re
 
 ## Why are the wall balls so hard?
 
-Because they are the last station, and you start them with a high heart rate. In the study by Brandt and colleagues (2025), heart rate, lactate and perceived effort were highest at the wall balls of the whole race. Maximum heart rate there was a median of 183 beats per minute, lactate 8.5 mmol/l and perceived effort 18 on the Borg scale of 6 to 20.
+Because they are the last station, and you start them with a high heart rate. In the study by Brandt and colleagues (2025), heart rate, lactate and perceived effort were highest at the wall balls of the whole race. Maximum heart rate there was a median of 183 beats per minute, lactate 8.5 mmol/l and perceived effort 18 on the Borg scale of 6 to 20. Note: in that simulated race the men did 100 wall balls with 6 kg, the women 75 with 4 kg.
 
-It is also the station where the differences are biggest. In a data analysis of over 14,000 results in Open men, from 15 races in 2024 and 2025, the wall balls had the biggest spread: a standard deviation of 2.02 minutes. Wall balls were also strongly linked to finish time. Rappelt and colleagues (2026) saw in seven seasons of Pro results that the wall balls were among the stations where placing shifted most relative to the final ranking.
+It is also the station where the differences are biggest. In a data analysis of over 14,000 results in Open men, from 15 races in 2024 and 2025, the wall balls had the biggest spread: a standard deviation of 2.02 minutes. Wall balls were also strongly linked to finish time. Rappelt and colleagues (2026) saw in seven seasons of PRO results that the wall balls were consistently among the stations where placing shifted strongly relative to the final ranking. In the running, that shift was smallest.
+
+## How much time do the wall balls take at 1:15?
+
+About 5 minutes. In a worked example from the Benchmrk quick check (Open Men, threshold pace 4:25/km, goal 1:15:00, 16 weeks, as of 21 December 2026), it is the longest station time of the race. This is an example, not a real athlete.
+
+| Group | Wall balls | Ball |
+|---|---|---|
+| Worked example 1:15, after 16 weeks | 5:10 | 6 kg |
+| Worked example 1:15, if you raced today | 5:30 | 6 kg |
+| Top 100 PRO women, 2024/25 | 3:59 | 6 kg |
+| Top 100 PRO men, 2024/25 | 3:55 | 9 kg |
+| Top 100 PRO men, 2018/19 | 6:06 | 9 kg |
+
+The top 100 PRO men got 2:11 faster at this station over seven seasons. Rappelt and colleagues also saw that a slow time at the strength stations, including the wall balls, weighs most heavily on the finish time of slower athletes. The budget for all stations is covered in station times at 1:15.
 
 ## How do you divide the 100 reps?
 
