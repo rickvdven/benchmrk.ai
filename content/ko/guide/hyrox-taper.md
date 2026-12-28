@@ -4,7 +4,8 @@ seoTitle: "하이록스(HYROX) 테이퍼: 마지막 2주 훈련법 | Benchmrk"
 description: 2주 테이퍼는 볼륨을 줄이고 페이스는 그대로 둡니다. 연구 결과, 마지막 시뮬레이션과 강한 근력 시점, 레이스 주 구성을 알려 드립니다.
 breadcrumb: 테이퍼
 order: 3
-updated: 2026-10-22
+published: 2026-10-22
+updated: 2026-12-14
 translationOf: gids/hyrox-taper
 answer: >-
   HYROX 레이스 마지막 2주는 볼륨을 줄이고 페이스는 그대로 두며 테이퍼하세요. 27개 연구의 메타분석에서 볼륨을 41~60% 줄인 2주 테이퍼가 가장 좋았습니다. Benchmrk는 테이퍼 첫 주에 볼륨의 약 65%, 레이스 주에 40%를 씁니다. 마지막 강한 시뮬레이션은 레이스 10~14일 전, 마지막 강한 근력은 7~10일 전입니다.
@@ -25,31 +26,33 @@ faq:
     a: 가볍게만 합니다. Benchmrk에서 마지막 강한 근력은 레이스 7~10일 전이고, 그 뒤에는 가벼운 스테이션 기술만 하며 한계까지 가지 않습니다.
   - q: 테이퍼로 얼마나 좋아지나요?
     a: Mujika와 Padilla의 리뷰에서는 대개 약 3%였고, 범위는 0.5~6%였습니다.
+  - q: B 레이스에도 테이퍼해야 하나요?
+    a: Benchmrk에서는 아닙니다. B 레이스는 그 주의 시뮬레이션을 대신하고, 전날 짧은 셰이크아웃을 하며, 레이스 2일 전후의 강한 훈련은 편안한 5 km 달리기가 됩니다. 2주 테이퍼는 A 레이스용입니다.
 sources:
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Mujika & Padilla (2003), Scientific bases for precompetition tapering strategies, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/12840640/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Wang et al. (2023), Effects of tapering on performance in endurance athletes, PLoS One
     url: https://pubmed.ncbi.nlm.nih.gov/37163550/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Vachon et al. (2021), Effects of tapering in team sports – meta-analysis, Eur J Sport Sci
     url: https://pubmed.ncbi.nlm.nih.gov/32172680/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Travis et al. (2020), Tapering and peaking maximal strength for powerlifting performance, Sports
     url: https://pubmed.ncbi.nlm.nih.gov/32917000/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: HYROX – Best HYROX Preparation
     url: https://hyrox.com/best-hyrox-preparation/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Brandt et al. (2025), Frontiers in Physiology
     url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1519240/full
-    accessed: 2026-10-22
+    accessed: 2026-12-14
   - title: Burke et al. (2011), Carbohydrates for training and competition, J Sports Sci
     url: https://pubmed.ncbi.nlm.nih.gov/21660838/
-    accessed: 2026-10-22
+    accessed: 2026-12-14
 ---
 ## 좋은 테이퍼는 얼마나 걸리나요?
 
@@ -67,7 +70,7 @@ HYROX 자체에 대한 테이퍼 연구는 아직 없습니다. 여기 조언은
 | 볼륨 | 41~60% 감소가 가장 좋음 | 볼륨의 약 65%, 이어 40% |
 | 강도 | 유지 | 레이스 페이스의 짧은 구간 유지 |
 | 훈련 횟수 | 유지하거나 많아야 약 20% 감소 | 휴식일을 늘리는 대신 짧고 가벼운 달리기 |
-| 패턴 | 한 번에 줄이는 것보다 점진적으로 줄이는 것이 나음 | 레이스 주에 볼륨이 더 내려감 |
+| 패턴 | 한 번에 줄이는 것보다 점진적으로 줄이는 것이 나음(Mujika와 Padilla), Wang에서는 둘 다 도움 | 레이스 주에 볼륨이 더 내려감 |
 
 Mujika와 Padilla(2003)는 테이퍼를 부하의 점진적이고 비선형적인 감소로 설명합니다. 그들의 리뷰에 따르면 테이퍼는 대개 약 3%를 가져오고 범위는 0.5~6%입니다.
 
@@ -94,7 +97,11 @@ Wang 등은 추가 부하 블록 뒤에 테이퍼 효과가 더 크다는 것을
 | 금 | 20분 셰이크아웃, 레이스 페이스 4 × 20초 또는 휴식 |
 | 토 | 레이스 |
 
-레이스 주에는 지구력 달리기, 인터벌, 시뮬레이션이 짧고 편안한 달리기가 됩니다. 이렇게 하면 볼륨이 크게 내려가는 동안 훈련 횟수는 거의 같게 유지됩니다.
+레이스 주에는 지구력 달리기, 인터벌, 시뮬레이션이 짧고 편안한 달리기가 됩니다. 이렇게 하면 볼륨이 크게 내려가는 동안 훈련 횟수는 거의 같게 유지됩니다. 레이스 당일 워밍업은 [HYROX 워밍업](/ko/guide/hyrox-warm-up)을 보세요.
+
+## B 레이스는 어떻게 테이퍼하나요?
+
+전체 테이퍼는 하지 않습니다. Benchmrk에서 테이퍼는 A 레이스에만 있습니다. B 레이스는 그 주의 시뮬레이션을 대신합니다. 앱은 런 1~4를 절제해서 달리고 런 5부터 밀어붙이라고 권합니다. 전날에는 아주 편한 20분 셰이크아웃에 레이스 페이스 4 × 20초가 있습니다. 레이스 2일 전과 2일 후의 강한 훈련은 편안한 5 km 달리기가 됩니다. 레이스 다음 날은 회복입니다. 달리지 말고 30분 걷거나 가볍게 자전거를 타세요.
 
 ## 레이스 전과 중에 무엇을 먹나요?
 
