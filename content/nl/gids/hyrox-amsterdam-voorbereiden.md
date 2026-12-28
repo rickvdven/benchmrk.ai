@@ -6,7 +6,7 @@ breadcrumb: Amsterdam voorbereiden
 order: 22
 published: 2026-10-22
 topic: races
-updated: 2026-10-22
+updated: 2026-12-28
 answer: >-
   Met 13 weken tot HYROX Amsterdam (22 tot 31 januari 2027) kun je bijna een volledige opbouw doen: 3 weken
   basis, 3 weken drempel, 3 weken compromised running, 2 weken piek en 2 weken taper. Dat is 3 weken korter
@@ -17,7 +17,7 @@ summary:
   - "Voorbeeldverdeling: 3 weken basis, 3 drempel, 3 compromised running, 2 piek, 2 taper."
   - De piekweken vallen rond Kerst en Oud en Nieuw; plan je sims op vaste dagen.
   - Laatste zware sim 10 tot 14 dagen voor de race, laatste zware kracht 7 tot 10 dagen ervoor.
-  - Amsterdam loopt over twee weken; schuif de taperdata mee met je racedag.
+  - Amsterdam loopt over twee weken; schuif de taperdata mee met je racedag, zie de tabel per datum.
 faq:
   - q: Is 13 weken genoeg voor HYROX Amsterdam?
     a: Ja. Het HYROX Sports Science Report noemt minimaal 6 weken, en Benchmrk rekent met 16 weken als volledige opbouw. Met 13 weken worden de fases iets korter.
@@ -28,24 +28,26 @@ faq:
   - q: Welke divisies zijn er in Amsterdam?
     a: Volgens de racepagina onder meer Men, Women, de Pro-divisies, Doubles, Relay en Company Challenge, plus HYROX Youngstars voor leeftijd 8 tot 15. Pro-divisies racen op bepaalde dagen.
   - q: Kan ik mijn ticket nog annuleren?
-    a: Alleen met een Flex Add-On, en die kun je achteraf niet meer toevoegen. Daarmee krijg je tot 31 dagen voor de racedag 100 % terug en tot 7 dagen ervoor 50 %. Voor een race op 22 januari is dat tot 22 december.
+    a: Alleen met een Flex Add-On, en die kun je achteraf niet meer toevoegen. Daarmee krijg je tot 31 dagen voor je racedag 100 % terug en tot 7 dagen ervoor 50 %. Voor een race op 22 januari kan 100 % dus niet meer, en 50 % tot 15 januari om 07:59.
+  - q: Hoe laat start mijn divisie in Amsterdam?
+    a: Volgens het voorlopige schema starten Men op alle zaterdagen en op 22, 27 en 28 januari vanaf 08:00. Women Pro en Men Pro lopen op vrijdag 22 en vrijdag 29 januari. Je eigen starttijd volgt ongeveer 3 dagen vooraf.
 sources:
   - title: HYROX Amsterdam, officiële racepagina (data, locatie, divisies, tickets)
     url: https://hyrox.com/event/hyrox-amsterdam/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX, Find my race (kalender 2026/27)
     url: https://hyrox.com/find-my-race/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX Sports Science Report 2025 (Robinson & Olthof, concurrent training)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
     note: Aanbeveling om minimaal 6 weken gestructureerd te trainen.
   - title: HYROX Singles Rulebook, seizoen 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
 ---
 ## Wanneer is HYROX Amsterdam en wat moet je regelen?
 
@@ -61,8 +63,28 @@ HYROX Amsterdam staat voor 22 tot 31 januari 2027 in RAI Amsterdam, Europaplein 
 | Starttijd | Individuele link ongeveer 3 dagen vooraf, wijzigen kan niet |
 | Annuleren | Alleen met Flex Add-On: 100 % terug tot 31 dagen voor de race, 50 % tot 7 dagen ervoor |
 | Overboeken | Niet mogelijk, ook niet naar een andere divisie |
+| Naam wijzigen | Met Flex Lite of Flex Add-On, tot 07:59 op de dag voor je race |
+| Parkeren | Dagkaart vooraf € 32 via parkeren.rai.nl, op de dag zelf € 6 per uur tot € 38 |
+| Tas | Bag drop naast de kleedkamers, ophalen binnen 1 uur na je finish |
 
-Parkeren, kleedkamers en warming-upruimte staan op de racepagina nog op TBA.
+Kleedkamers, warming-upruimte, het aantal rondes en de early check-in staan op 28 december nog op TBA. Neem je ID mee, want zonder ID kun je niet inchecken. Een ander kan dat niet voor je doen.
+
+## Wanneer start jouw divisie?
+
+Dat hangt af van je divisie en je dag. Dit zijn de eerste en laatste startwave uit het voorlopige schema voor de singles (peildatum 28 december 2026).
+
+| Dag | Men | Women | Men Pro | Women Pro |
+|---|---|---|---|---|
+| Vr 22 jan | 08:00–10:00 | 18:30–19:10 | 12:00–13:50 | 10:20–11:30 |
+| Za 23 jan | 08:00–12:20 | – | – | – |
+| Zo 24 jan | – | 12:10–16:00 | – | – |
+| Wo 27 jan | 08:00–11:00 | 15:40–17:10 | – | – |
+| Do 28 jan | 08:00–11:00 | 15:30–17:10 | – | – |
+| Vr 29 jan | – | – | 10:40–12:50 | 09:30–10:10 |
+| Za 30 jan | 08:00–12:40 | – | – | – |
+| Zo 31 jan | – | 11:50–15:10 | – | – |
+
+Start je om 08:00, 08:10 of 08:20, dan kun je pas vanaf 07:00 naar binnen. Doe je warming-up dan deels buiten.
 
 ## Hoe verdeel je 13 weken over de fases?
 
@@ -95,7 +117,19 @@ Taper 2 weken met minder volume en hetzelfde tempo. Bosquet en collega's (2007) 
 | Laatste zware kracht | Tussen dinsdag 12 en vrijdag 15 januari |
 | Race | Vrijdag 22 januari |
 
-Race je in het tweede deel, bijvoorbeeld op zaterdag 30 januari, schuif dan alles 8 dagen mee. De volledige uitleg staat in [HYROX-taper](/nl/gids/hyrox-taper).
+Race je in het tweede deel, schuif dan alles mee:
+
+| Racedag | Taper begint | Laatste zware sim | Laatste zware kracht | 50 % terug tot (Flex Add-On) |
+|---|---|---|---|---|
+| Vr 22 jan | 7 jan | 8–12 jan | 12–15 jan | 15 jan |
+| Do 28 jan | 13 jan | 14–18 jan | 18–21 jan | 21 jan |
+| Za 30 jan | 15 jan | 16–20 jan | 20–23 jan | 23 jan |
+
+De volledige uitleg staat in [HYROX-taper](/nl/gids/hyrox-taper).
+
+## Wat kun je in de laatste weken nog winnen?
+
+Vooral pacing en rust, geen nieuwe conditie meer. Op 28 december heb je nog 25 dagen tot vrijdag 22 januari, en de taper begint al na 10 dagen. Gebruik de tijd tot dan voor één volledige sim op racegewicht en één drempelsessie per week. Oefen in die sim het [looptempo dat bij je doeltijd hoort](/nl/gids/runs-pacen) en je route door de [Roxzone](/nl/gids/roxzone-tijd-winnen). Ingehaalde trainingen stapelen helpt niet; sla een gemiste sessie over.
 
 ## Welke divisie en welk formaat kies je?
 

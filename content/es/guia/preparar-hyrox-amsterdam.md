@@ -6,7 +6,7 @@ description: ¿Corres del 22 al 31 de enero de 2027 en RAI Ámsterdam? Plan de 1
 breadcrumb: Preparar Ámsterdam
 order: 22
 published: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-28
 answer: >-
   Con 13 semanas por delante hasta HYROX Ámsterdam (22 al 31 de enero de 2027) puedes hacer casi una
   progresión completa: 3 semanas de base, 3 de umbral, 3 de compromised running, 2 de pico y 2 de taper. Son
@@ -17,7 +17,7 @@ summary:
   - "Reparto de ejemplo: 3 semanas de base, 3 de umbral, 3 de compromised running, 2 de pico, 2 de taper."
   - Las semanas de pico caen en Navidad y Nochevieja; planifica tus simulacros en días fijos.
   - Último simulacro pesado 10 a 14 días antes de la carrera, última fuerza pesada 7 a 10 días antes.
-  - Ámsterdam se extiende a lo largo de dos semanas; mueve las fechas de taper según tu día de carrera.
+  - Ámsterdam se extiende a lo largo de dos semanas; mueve las fechas de taper según tu día de carrera, mira la tabla por fecha.
 faq:
   - q: ¿Bastan 13 semanas para HYROX Ámsterdam?
     a: Sí. El HYROX Sports Science Report recomienda al menos 6 semanas, y Benchmrk cuenta con 16 semanas como progresión completa. Con 13 semanas, las fases se acortan algo.
@@ -28,24 +28,26 @@ faq:
   - q: ¿Qué divisiones hay en Ámsterdam?
     a: Según la página de la carrera, entre otras Men, Women, las divisiones Pro, Doubles, Relay y Company Challenge, además de HYROX Youngstars para edades de 8 a 15 años. Las divisiones Pro corren en días concretos.
   - q: ¿Todavía puedo cancelar mi entrada?
-    a: Solo con un Flex Add-On, que después ya no se puede añadir. Con él recibes el 100 % hasta 31 días antes del día de la carrera y el 50 % hasta 7 días antes. Para una carrera el 22 de enero, eso es hasta el 22 de diciembre.
+    a: Solo con un Flex Add-On, que después ya no se puede añadir. Con él recibes el 100 % hasta 31 días antes del día de la carrera y el 50 % hasta 7 días antes. Para una carrera el 22 de enero el 100 % ya no es posible, y el 50 % es hasta el 15 de enero a las 07:59.
+  - q: ¿A qué hora sale mi división en Ámsterdam?
+    a: Según el calendario provisional, Men sale los dos sábados y el 22, 27 y 28 de enero desde las 08:00. Women Pro y Men Pro corren el viernes 22 y el viernes 29 de enero. Tu hora de salida llega unos 3 días antes.
 sources:
   - title: HYROX Amsterdam, página oficial de la carrera (fechas, lugar, divisiones, entradas)
     url: https://hyrox.com/event/hyrox-amsterdam/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX, Find my race (calendario 2026/27)
     url: https://hyrox.com/find-my-race/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX Sports Science Report 2025 (Robinson & Olthof, concurrent training)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
     note: Recomendación de entrenar de forma estructurada al menos 6 semanas.
   - title: HYROX Singles Rulebook, temporada 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
 ---
 ## ¿Cuándo es HYROX Ámsterdam y qué tienes que organizar?
 
@@ -61,8 +63,28 @@ HYROX Ámsterdam se celebra del 22 al 31 de enero de 2027 en RAI Ámsterdam, Eur
 | Hora de salida | Enlace individual unos 3 días antes, no se puede cambiar |
 | Cancelar | Solo con Flex Add-On: 100 % de devolución hasta 31 días antes de la carrera, 50 % hasta 7 días antes |
 | Traspaso | No es posible, tampoco a otra división |
+| Cambio de nombre | Con Flex Lite o Flex Add-On, hasta las 07:59 del día antes de tu carrera |
+| Aparcamiento | Entrada de día por adelantado 32 € en parkeren.rai.nl, el mismo día 6 € por hora hasta 38 € |
+| Bolsa | Bag drop junto a los vestuarios, recogida en 1 hora tras tu llegada |
 
-Aparcamiento, vestuarios y zona de calentamiento figuran todavía como TBA en la página de la carrera.
+Vestuarios, zona de calentamiento, número de vueltas y early check-in siguen como TBA el 28 de diciembre. Lleva tu documento de identidad, porque sin él no puedes hacer el check-in. Otra persona no puede hacerlo por ti.
+
+## ¿Cuándo sale tu división?
+
+Depende de tu división y de tu día. Estas son la primera y la última oleada del calendario provisional para singles (consultado el 28 de diciembre de 2026).
+
+| Día | Men | Women | Men Pro | Women Pro |
+|---|---|---|---|---|
+| Vi 22 ene | 08:00–10:00 | 18:30–19:10 | 12:00–13:50 | 10:20–11:30 |
+| Sá 23 ene | 08:00–12:20 | – | – | – |
+| Do 24 ene | – | 12:10–16:00 | – | – |
+| Mi 27 ene | 08:00–11:00 | 15:40–17:10 | – | – |
+| Ju 28 ene | 08:00–11:00 | 15:30–17:10 | – | – |
+| Vi 29 ene | – | – | 10:40–12:50 | 09:30–10:10 |
+| Sá 30 ene | 08:00–12:40 | – | – | – |
+| Do 31 ene | – | 11:50–15:10 | – | – |
+
+Si sales a las 08:00, 08:10 o 08:20, solo puedes entrar desde las 07:00. Haz entonces parte del calentamiento fuera.
 
 ## ¿Cómo repartes 13 semanas entre las fases?
 
@@ -95,7 +117,19 @@ Haz taper 2 semanas con menos volumen y el mismo ritmo. Bosquet y colaboradores 
 | Última fuerza pesada | Entre el martes 12 y el viernes 15 de enero |
 | Carrera | Viernes 22 de enero |
 
-Si corres en la segunda parte, por ejemplo el sábado 30 de enero, mueve todo 8 días. La explicación completa está en [taper para HYROX](/es/guia/taper-hyrox).
+Si corres en la segunda parte, mueve todo también:
+
+| Día de carrera | Empieza el taper | Último simulacro pesado | Última fuerza pesada | 50 % de devolución hasta (Flex Add-On) |
+|---|---|---|---|---|
+| Vi 22 ene | 7 ene | 8–12 ene | 12–15 ene | 15 ene |
+| Ju 28 ene | 13 ene | 14–18 ene | 18–21 ene | 21 ene |
+| Sá 30 ene | 15 ene | 16–20 ene | 20–23 ene | 23 ene |
+
+La explicación completa está en [taper para HYROX](/es/guia/taper-hyrox).
+
+## ¿Qué puedes ganar todavía en las últimas semanas?
+
+Sobre todo ritmo y descanso, ya no forma nueva. El 28 de diciembre te quedan 25 días hasta el viernes 22 de enero, y el taper empieza ya a los 10 días. Usa el tiempo hasta entonces para un simulacro completo con pesos de carrera y una sesión de umbral por semana. Practica en ese simulacro el [ritmo que corresponde a tu objetivo](/es/guia/ritmo-en-las-carreras-hyrox) y tu recorrido por la [Roxzone](/es/guia/ganar-tiempo-en-la-roxzone). Acumular sesiones perdidas no ayuda; si te saltaste una, déjala.
 
 ## ¿Qué división y qué formato eliges?
 
