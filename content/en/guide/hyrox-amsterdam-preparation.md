@@ -5,7 +5,7 @@ description: Racing 22 to 31 January 2027 at RAI Amsterdam? A 13-week build in f
 breadcrumb: Amsterdam preparation
 order: 22
 published: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-28
 translationOf: gids/hyrox-amsterdam-voorbereiden
 answer: >-
   With 13 weeks to HYROX Amsterdam (22 to 31 January 2027) you can do almost a full build: 3 weeks of base,
@@ -17,7 +17,7 @@ summary:
   - "Example split: 3 weeks base, 3 threshold, 3 compromised running, 2 peak, 2 taper."
   - The peak weeks fall around Christmas and New Year; plan your sims on fixed days.
   - Last heavy sim 10 to 14 days before the race, last heavy strength 7 to 10 days before.
-  - Amsterdam runs over two weeks; shift the taper dates with your race day.
+  - Amsterdam runs over two weeks; shift the taper dates with your race day, see the table by date.
 faq:
   - q: Is 13 weeks enough for HYROX Amsterdam?
     a: Yes. The HYROX Sports Science Report names at least 6 weeks, and Benchmrk uses 16 weeks as a full build. With 13 weeks the phases get slightly shorter.
@@ -28,24 +28,26 @@ faq:
   - q: Which divisions are there in Amsterdam?
     a: According to the race page, among others Men, Women, the Pro divisions, Doubles, Relay and Company Challenge, plus HYROX Youngstars for ages 8 to 15. Pro divisions race on certain days.
   - q: Can I still cancel my ticket?
-    a: Only with a Flex Add-On, and you cannot add that afterwards. It gets you 100% back up to 31 days before race day and 50% up to 7 days before. For a race on 22 January, that is up to 22 December.
+    a: Only with a Flex Add-On, and you cannot add that afterwards. It gets you 100% back up to 31 days before race day and 50% up to 7 days before. For a race on 22 January 100% is no longer possible, and 50% is until 15 January at 07:59.
+  - q: What time does my division start in Amsterdam?
+    a: According to the provisional schedule, Men start on both Saturdays and on 22, 27 and 28 January from 08:00. Women Pro and Men Pro run on Friday 22 and Friday 29 January. Your own start time follows about 3 days beforehand.
 sources:
   - title: HYROX Amsterdam, official race page (dates, location, divisions, tickets)
     url: https://hyrox.com/event/hyrox-amsterdam/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX, Find my race (calendar 2026/27)
     url: https://hyrox.com/find-my-race/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: HYROX Sports Science Report 2025 (Robinson & Olthof, concurrent training)
     url: https://hyrox.com/wp-content/uploads/2025/12/SSAC-Report.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
     note: Recommendation to train in a structured way for at least 6 weeks.
   - title: HYROX Singles Rulebook, season 26/27
     url: https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf
-    accessed: 2026-10-22
+    accessed: 2026-12-28
   - title: Bosquet et al. (2007), Effects of tapering on performance – a meta-analysis, Med Sci Sports Exerc
     url: https://pubmed.ncbi.nlm.nih.gov/17762369/
-    accessed: 2026-10-22
+    accessed: 2026-12-28
 ---
 ## When is HYROX Amsterdam and what do you need to arrange?
 
@@ -61,8 +63,28 @@ HYROX Amsterdam takes place from 22 to 31 January 2027 at RAI Amsterdam, Europap
 | Start time | Individual link about 3 days beforehand, cannot be changed |
 | Cancelling | Only with Flex Add-On: 100% back up to 31 days before the race, 50% up to 7 days before |
 | Transfers | Not possible, not even to another division |
+| Name change | With Flex Lite or Flex Add-On, until 07:59 on the day before your race |
+| Parking | Day ticket in advance €32 via parkeren.rai.nl, on the day itself €6 per hour up to €38 |
+| Bag | Bag drop next to the changing rooms, collect within 1 hour after your finish |
 
-Parking, changing rooms and warm-up space are still TBA on the race page.
+Changing rooms, warm-up space, the number of laps and early check-in are still TBA on 28 December. Bring your ID, because without it you cannot check in. Someone else cannot do it for you.
+
+## When does your division start?
+
+That depends on your division and your day. These are the first and last start waves from the provisional schedule for the singles (checked on 28 December 2026).
+
+| Day | Men | Women | Men Pro | Women Pro |
+|---|---|---|---|---|
+| Fri 22 Jan | 08:00–10:00 | 18:30–19:10 | 12:00–13:50 | 10:20–11:30 |
+| Sat 23 Jan | 08:00–12:20 | – | – | – |
+| Sun 24 Jan | – | 12:10–16:00 | – | – |
+| Wed 27 Jan | 08:00–11:00 | 15:40–17:10 | – | – |
+| Thu 28 Jan | 08:00–11:00 | 15:30–17:10 | – | – |
+| Fri 29 Jan | – | – | 10:40–12:50 | 09:30–10:10 |
+| Sat 30 Jan | 08:00–12:40 | – | – | – |
+| Sun 31 Jan | – | 11:50–15:10 | – | – |
+
+If you start at 08:00, 08:10 or 08:20, you can only get in from 07:00. Then do part of your warm-up outside.
 
 ## How do you divide 13 weeks over the phases?
 
@@ -95,7 +117,19 @@ Taper for 2 weeks with less volume and the same pace. Bosquet and colleagues (20
 | Last heavy strength | Between Tuesday 12 and Friday 15 January |
 | Race | Friday 22 January |
 
-If you race in the second part, for example on Saturday 30 January, shift everything by 8 days. The full explanation is in [the HYROX taper](/en/guide/hyrox-taper).
+If you race in the second part, shift everything along:
+
+| Race day | Taper starts | Last heavy sim | Last heavy strength | 50% back until (Flex Add-On) |
+|---|---|---|---|---|
+| Fri 22 Jan | 7 Jan | 8–12 Jan | 12–15 Jan | 15 Jan |
+| Thu 28 Jan | 13 Jan | 14–18 Jan | 18–21 Jan | 21 Jan |
+| Sat 30 Jan | 15 Jan | 16–20 Jan | 20–23 Jan | 23 Jan |
+
+The full explanation is in [the HYROX taper](/en/guide/hyrox-taper).
+
+## What can you still gain in the last weeks?
+
+Mostly pacing and rest, no new fitness. On 28 December you have 25 days left until Friday 22 January, and the taper already starts after 10 days. Use the time until then for one full sim at race weight and one threshold session per week. In that sim, practise the [run pace that goes with your goal time](/en/guide/hyrox-run-pacing) and your route through the [Roxzone](/en/guide/save-time-in-the-roxzone). Stacking missed sessions does not help; skip a session you missed.
 
 ## Which division and format do you choose?
 
